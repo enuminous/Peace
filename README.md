@@ -1,5 +1,38 @@
-# Peace
+# Peace — Towards a Corrigible Civilization
 
-Monolithic LLC · EFMW–PEACE–001
+**Monolithic LLC · EFMW–PEACE–001 · v1.0.0 · 2026-12-01**
 
-Research repository for evidence-bounded peacebuilding. Full site and reproducibility package follow in the next commit.
+An evidence-bounded research site, synthetic laboratory and proposed architecture for peaceful coordination. This is a dated research release, not a live conflict tracker, a military advisory tool, a validated predictive model, or an endorsed policy.
+
+- [Site entry](index.html) · [GitHub Pages candidate](https://enuminous.github.io/Peace/) (deployment status must be checked)
+- [Full paper](research/PAPER.md) · [original pinned publication](https://github.com/enuminous/papers/blob/dccf3a2620b088b7e68377cac9a79a183602eea2/EFMW-PEACE-001-Towards-a-Corrigible-Civilization-2026-12-01.md)
+- [Protocol](docs/PROTOCOL.md) · [Evidence and privacy](docs/EVIDENCE.md) · [Claim ledger](research/CLAIMS.md)
+- [Exact synthetic experiment](research/EXPERIMENT.md) · [Source and agenda registry](data/registry.json)
+- [Contributing and correction process](CONTRIBUTING.md)
+
+## Run locally
+
+Clone the repository and open `index.html` directly in a modern browser. No remote APIs, package installation, analytics, accounts or network calls are needed for the interactive panels. External links navigate to cited sources. Alternatively:
+
+```sh
+python3 -m http.server 8000
+# open http://localhost:8000
+node tests/test.js
+python3 scripts/replay.py
+```
+
+Node.js 20+ and Python 3.9+ suffice for tests, with no third-party packages. The site includes region filters, two-actor trajectories, an exact five-condition replay, a synthetic evidence gate and a hypothetical peace dividend.
+
+## Evidence and governance
+
+The source links and dated figures are inherited from the previously published paper. Individual external claims and links were not independently revalidated for this repository release. The regional entries are a selective proposed agenda, not verified current conflict status. No field deployment, full Zoo execution, Lean verification, empirical validation or independent expert review is claimed. SAM is symbolic epistemic memory, not quantum computing. Orion conceptual origin: A. Beth Jones / TGS:ATE; this repository does not assert ownership, equity or joint authorship. No confidential evidence or personally identifying witness material should be posted.
+
+## Hosting
+
+The included GitHub Actions workflow tests the replay and deploys a whitelisted static site using GitHub Pages. A repository administrator may need to select **Settings → Pages → Build and deployment → Source → GitHub Actions**. A workflow file is not proof of a successful deployment.
+
+## Reuse
+
+No new license is asserted by this release; consult the repository owner for permission to redistribute or modify material. External sources retain their own rights.
+
+*Coherence imposed through terror is not peace. Agreement imposed through falsehood is not truth.*
