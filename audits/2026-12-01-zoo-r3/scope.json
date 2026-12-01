@@ -1,0 +1,477 @@
+{
+  "audit": "PEACE-ZOO-001-R3",
+  "date": "2026-12-01",
+  "target": "834c088d035efe135440ece5e4ed6ba34fd1236c",
+  "legacyTarget": "425762e3f50daf6bde3c147b614b770474be9ad5",
+  "pins": {
+    "src/model.js": "a26cbc2c0f61aa4dc70fc7f9c09c575abcb3ff80",
+    "src/site.js": "461f4986cd342081e3013401080f8280baf4f6d0",
+    "oldModel": "bf83d12268dfcf1f95bbf8fd6a73f2001124b4ec",
+    "historicalResults": "63710e3181611c1f76efb408c36486a656584137",
+    "previousScope": "65dd69753c8b551fc945776ed9c64c39eaeeddb2",
+    "r2Runner": "9a49c7f0150ee3c0eeef47391656e3328673c24d",
+    "r2Expected": "6bc955b026bc05d4299353e2fea89267edfe83fb"
+  },
+  "zooRef": "44d9881e8878a702fdfa47da53d80436276d92a6",
+  "coverageBlob": "377fb251c44cc2c956fed0015bf59b8971d13139",
+  "operationBlobs": {
+    "Cat": "9c612165af141d5421f18eacf43d41dd9dcba8ad",
+    "Weasel": "17396b0cc75eb897168d9c7996d2651a7b8521d4",
+    "Turtle": "03bd011560a910b2989ecb6d8b0075bb6f62e47c",
+    "Rhino": "f554ee79806f8d94b95497582335bf3fe1dfe42d"
+  },
+  "counts": {
+    "PASS": 2,
+    "FAIL": 0,
+    "UNRESOLVED": 44,
+    "N/A": 0
+  },
+  "determinedFraction": "2/46",
+  "unresolvedFraction": "44/46",
+  "classification": "QUALIFIED",
+  "policy": "Manual accounting against alternative limiter thresholds; upstream aggregator not executed",
+  "roster": [
+    {
+      "name": "TORTOISE",
+      "scope": "ordered split; temporal separation contract; Brier gain",
+      "module": "Tortoise",
+      "upstreamCommit": "6658128fd2df96ff6c32fce219bfc9ee3e8876da",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "OWL",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Owl",
+      "upstreamCommit": "afe43985e76e74e65ff76e64b4c753eab11f1abc",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "OCTOPUS",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Octopus",
+      "upstreamCommit": "e590a6d9d757357da72f043facc62e22d40df45e",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "GECKO",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Gecko",
+      "upstreamCommit": "0345f2ed1d98c15306312c828cfe68e6fa8c5c2e",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "HIVE",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Hive",
+      "upstreamCommit": "e66e03d67c19f1f1e663a2a7feaea9f21c48384e",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "EAGLE",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Eagle",
+      "upstreamCommit": "d4f6fb0293129de8850fa15667b75aaaa7cc5339",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "CRAB",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Crab",
+      "upstreamCommit": "f49f430353c954f54567e754b9bea60b26c40732",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "SHEPHERD",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Shepherd",
+      "upstreamCommit": "c875bad6c5185cc3d5813fb097e5ccc2c27b5234",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "PULSE",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Pulse",
+      "upstreamCommit": "78b7bd4a4fa1597373e184fbe895a513574c8939",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "CAT",
+      "scope": "ablation penalty and sign classifier; exact-integer sign reference",
+      "module": "Cat",
+      "upstreamCommit": "9bf56f891b3ac22e38089ade0351852df1670d11",
+      "status": "PASS",
+      "execution": "EXECUTED_TRANSCRIPTION",
+      "reason": "Exact ablation penalties +3246 and +4838 reproduced on synthetic grid."
+    },
+    {
+      "name": "FOX",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Fox",
+      "upstreamCommit": "b4c317d45b7f2b69e92a657ba8d9ccdb4977a457",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "SPIDER",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Spider",
+      "upstreamCommit": "fd8f546d528f0c740248baddd6f0ea05e60abc25",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "RAVEN",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Raven",
+      "upstreamCommit": "d18b4a8e05812ea3d577aa63643071c09fad3ea9",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "DOLPHIN",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Dolphin",
+      "upstreamCommit": "718b09ca4966d76e186cda7971d09be2caa39321",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "ANT",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Ant",
+      "upstreamCommit": "e7432f132a47804626322ba7343d187bd2425a75",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "MOTH",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Moth",
+      "upstreamCommit": "08e5ce7cf219f6009b446829110c3399b658a5bd",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "SHARK",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Shark",
+      "upstreamCommit": "13ef3943eb389a157f214fc4db054e926b22aa5a",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "PENGUIN",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Penguin",
+      "upstreamCommit": "1a99e0c1eb1c6902d2909721aae9ac8e76bfb75e",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "BAT",
+      "scope": "verdict kernel with source placebo precedence; fitting excluded",
+      "module": "Bat",
+      "upstreamCommit": "67c2c0e3cd6fb035a0e47862ec3f7e64729fa92d",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "HEDGEHOG",
+      "scope": "generalization verdict and environment separation obligation; training excluded",
+      "module": "Hedgehog",
+      "upstreamCommit": "2e9b46039a6422961f9f08fb6457e2634a4c1de4",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "CROCODILE",
+      "scope": "difference-in-differences kernel and conditional identification contract",
+      "module": "Crocodile",
+      "upstreamCommit": "2407241cc2d77f58bc044f9be6bff8ceb5c0b55a",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "DRAGON",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported",
+      "module": "Dragon",
+      "upstreamCommit": "9ac2ffe7a271e5375b3bb5a2e6936c822fcc711f",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "No scoped feature columns, target outcomes or approved adapter."
+    },
+    {
+      "name": "TURTLE",
+      "scope": "summary verdict and veto precedence; group normalization supplied",
+      "module": "Turtle",
+      "upstreamCommit": "ff98950fcb40f8a8c151a5c9466d11a240146beb",
+      "status": "UNRESOLVED",
+      "execution": "EXECUTED_TRANSCRIPTION",
+      "reason": "Prior F01 veto cleared within replay; kernel returns insufficient (one evidence group, minimum three). Not independent assurance."
+    },
+    {
+      "name": "MAGPIE",
+      "scope": "groundedness and history-dependent alarm; entropy/storage excluded",
+      "module": "Magpie",
+      "upstreamCommit": "342438c179832be2fe8b6dbdf1b4b5b0097df2ce",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "WOLF",
+      "scope": "local channel contribution, weight, EMA and alarm contract; graph aggregation supplied",
+      "module": "Wolf",
+      "upstreamCommit": "7e4fd6d2b7c8829138a5f2d58f1b4cf39ed208c4",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "ELEPHANT",
+      "scope": "active-event filter and fuel-bounded lineage abstraction; full memory API excluded",
+      "module": "Elephant",
+      "upstreamCommit": "a30bd9ae77d7df31f35b533e5310eb7e06aa3d40",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "CHAMELEON",
+      "scope": "unexplained/noise-adjusted excess; supplied centroid distances",
+      "module": "Chameleon",
+      "upstreamCommit": "75095bd9834953d52a88fd8c64f75393e15d880f",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "JELLYFISH",
+      "scope": "dynamic edge weight, flow, next health and harm; graph aggregation supplied",
+      "module": "Jellyfish",
+      "upstreamCommit": "7119a66a75092354deee27dcb89f1d20add4e4e6",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "BEAVER",
+      "scope": "acceptance contract including bounds and rollback flags; external repair not certified",
+      "module": "Beaver",
+      "upstreamCommit": "f6255d49e71e31c325d474039d4e01163266608b",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "MANTIS",
+      "scope": "calibrated z-score aggregation and state decision; baseline fitting supplied",
+      "module": "Mantis",
+      "upstreamCommit": "a9fd85eb62a22d3667201dd6747bf8d296ad9083",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "BISON",
+      "scope": "single-component queue transition; exact natural-number capacity bound",
+      "module": "Bison",
+      "upstreamCommit": "588acafecff764cb417637861d6d9a1e6bdf502f",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "WEASEL",
+      "scope": "bounded finding filter; target search/enumeration remains external",
+      "module": "Weasel",
+      "upstreamCommit": "fa2d91ae108f6b3bb515fb16ff0c22ae02324b06",
+      "status": "PASS",
+      "execution": "EXECUTED_TRANSCRIPTION",
+      "reason": "Legacy negative control reproduces two retained one-coordinate false convergence findings; corrected model retains zero. No label mismatch in specified 84,500 cases."
+    },
+    {
+      "name": "SALMON",
+      "scope": "unresolved-mass kernel and fuel-bounded trace abstraction; weighted tracing excluded",
+      "module": "Salmon",
+      "upstreamCommit": "b141f6ccd5b0e789ceddaa91ec9e664cd02c4981",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "ORCA",
+      "scope": "handoff checks and aggregate coordination formula; pairwise metrics supplied",
+      "module": "Orca",
+      "upstreamCommit": "a5caecf5a81b05495904528b0135fd272daaf90e",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "MOLE",
+      "scope": "observability gap and coverage-gated hidden-failure flag; indicators supplied",
+      "module": "Mole",
+      "upstreamCommit": "523f8017851070f2c5d0249da4601357b24dda24",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "LYNX",
+      "scope": "novelty, yield and emergence contract; reference distances supplied",
+      "module": "Lynx",
+      "upstreamCommit": "d2f705136a616190f2c135ec9fa0df57b5c34020",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "HORSE",
+      "scope": "trust/workload/joint-effectiveness kernels and handoff contract",
+      "module": "Horse",
+      "upstreamCommit": "e55b6881a1d3a0e10fb32e474a3612aa4bf0ab69",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "TERMITE",
+      "scope": "agent update and synchronous mapping; graph weighted inputs supplied",
+      "module": "Termite",
+      "upstreamCommit": "76f70136ebf3b9e8bf4f38d971cce07cb2e73b0f",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "PHOENIX",
+      "scope": "recovery completeness and hold-window predicate; fidelity inputs supplied",
+      "module": "Phoenix",
+      "upstreamCommit": "20079489fe4c180105d43b4382733a5506e27beb",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "COBRA",
+      "scope": "persistent/proxy divergence and risk kernels; deltas supplied",
+      "module": "Cobra",
+      "upstreamCommit": "1af3a2016813a04a414be3c79a2b40b158154783",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "WHALE",
+      "scope": "cumulative deviation, history gap and stability formula; slope supplied",
+      "module": "Whale",
+      "upstreamCommit": "c64bbfb54fce0d4dba2eb3d9a285bba7c7605d39",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "FALCON",
+      "scope": "latency/missed/reaction-margin kernel; streaming threshold monitor excluded",
+      "module": "Falcon",
+      "upstreamCommit": "bf74635c358b997983a3ee19a4e7c9bd23bc8436",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "RHINO",
+      "scope": "retention, amplification and graceful-failure kernels; invariants supplied",
+      "module": "Rhino",
+      "upstreamCommit": "8718a3132ffc46ec46564fc0d4fd086637235cca",
+      "status": "UNRESOLVED",
+      "execution": "EXECUTED_DIAGNOSTIC",
+      "reason": "Retention 10777/13279 = 0.8115821974546276. No validated resilience criterion."
+    },
+    {
+      "name": "BONOBO",
+      "scope": "gain, exploitation and cooperation score; dispersion supplied",
+      "module": "Bonobo",
+      "upstreamCommit": "40a3c44a997b5e66ebb2c2dbae4d33ce779e630a",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "AXOLOTL",
+      "scope": "recovery, efficiency and resilience; transformation/invariants supplied",
+      "module": "Axolotl",
+      "upstreamCommit": "af8e011f0be6f5852b3d102d4004aaf86e2bcfd4",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    },
+    {
+      "name": "BUTTERFLY",
+      "scope": "layer update, amplification and bounded trajectory; graph comparison excluded",
+      "module": "Butterfly",
+      "upstreamCommit": "5952c7f260f65835e1a67d4502aac1e4015bfe49",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN",
+      "reason": "Required domain-specific inputs, adapters or outcome evidence not established; no result inferred."
+    }
+  ],
+  "extensions": [
+    {
+      "name": "Chimera",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "Circus",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "Zoo-Monster",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "Woodpecker",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "Nightingale",
+      "status": "UNRESOLVED",
+      "execution": "NOT_RUN"
+    }
+  ],
+  "scopeLimit": "Four bounded adapters transcribed from pinned Zoo definitions. The other 42 main operations and five previously listed extension decision models not run. No Lean runtime, full upstream pipelines, empirical validation, or independent reviewer."
+}
