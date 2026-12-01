@@ -1,0 +1,73 @@
+{
+  "schema": "PEACE-ZOO-001-R2-v1",
+  "scope": "synthetic display classifier regression; not a full Zoo or geopolitical validation",
+  "gridEvaluations": 84500,
+  "gridRows": [
+    {
+      "name": "baseline",
+      "p": 100,
+      "q": 100,
+      "total": 16900,
+      "counts": {
+        "Convergent": 6283,
+        "Marginal": 624,
+        "Divergent": 9993
+      },
+      "mismatches": 0
+    },
+    {
+      "name": "reciprocal",
+      "p": 100,
+      "q": 60,
+      "total": 16900,
+      "counts": {
+        "Convergent": 8441,
+        "Marginal": 402,
+        "Divergent": 8057
+      },
+      "mismatches": 0
+    },
+    {
+      "name": "internal",
+      "p": 80,
+      "q": 100,
+      "total": 16900,
+      "counts": {
+        "Convergent": 10033,
+        "Marginal": 42,
+        "Divergent": 6825
+      },
+      "mismatches": 0
+    },
+    {
+      "name": "combined",
+      "p": 80,
+      "q": 60,
+      "total": 16900,
+      "counts": {
+        "Convergent": 13279,
+        "Marginal": 36,
+        "Divergent": 3585
+      },
+      "mismatches": 0
+    },
+    {
+      "name": "weaker",
+      "p": 80,
+      "q": 90,
+      "total": 16900,
+      "counts": {
+        "Convergent": 10777,
+        "Marginal": 3,
+        "Divergent": 6120
+      },
+      "mismatches": 0
+    }
+  ],
+  "gridMismatches": 0,
+  "historicalCounterexamplesFixed": 23,
+  "additionalBoundaryControls": 17,
+  "naturalStringControl": 1,
+  "invalidInputsRejected": 12,
+  "exactSweepCountsUnchanged": true
+}

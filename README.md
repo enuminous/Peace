@@ -12,7 +12,7 @@ An evidence-bounded research site, synthetic laboratory and proposed architectur
 
 ## Zoo audit
 
-[PEACE-ZOO-001 — published bounded execution](audits/2026-12-01-zoo/README.md) · [46-row ledger](audits/2026-12-01-zoo/roster.csv) · [Raw results](audits/2026-12-01-zoo/results.json). 1 PASS, 2 FAIL (same underlying boundary defect), 43 UNRESOLVED. Exact synthetic sweep reproduced; interactive label defect preserved. No full Zoo or Lean execution claimed.
+[PEACE-ZOO-001 — published bounded execution](audits/2026-12-01-zoo/README.md) · [46-row ledger](audits/2026-12-01-zoo/roster.csv) · [Raw results](audits/2026-12-01-zoo/results.json). 1 PASS, 2 FAIL (same underlying boundary defect), 43 UNRESOLVED. Exact synthetic sweep reproduced; interactive label defect preserved in the historical report. [R2 correction and regression](audits/2026-12-01-zoo-r2/README.md): exact decimal classification; 0/84,500 mismatches and all 23 historical counterexamples corrected in the bounded regression. No full Zoo or Lean execution claimed.
 
 ## Run locally
 
