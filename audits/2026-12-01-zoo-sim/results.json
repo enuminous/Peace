@@ -1,0 +1,5323 @@
+{
+  "schema": "PEACE-ZOO-SIM-001-v1",
+  "scope": "conditional synthetic scenarios only; not real-world predictions or full upstream execution",
+  "paths": 640,
+  "states": 15360,
+  "operationCount": 52,
+  "outputsBeforeAggregation": 32641,
+  "overview": [
+    {
+      "regime": "baseline",
+      "latent": 0.822706016,
+      "observed": 0.812722403,
+      "missing": 0.10546875,
+      "goal": 0.177293984,
+      "proxy": 0.187277597,
+      "dropped": 11.59375,
+      "brierGain": 0.000294467,
+      "candidateBrier": 0.167447432,
+      "controlBrier": 0.167741898
+    },
+    {
+      "regime": "reciprocal",
+      "latent": 0.67073968,
+      "observed": 0.663886599,
+      "missing": 0.10546875,
+      "goal": 0.32926032,
+      "proxy": 0.336113401,
+      "dropped": 7.537109375,
+      "brierGain": -0.001764747,
+      "candidateBrier": 0.186481428,
+      "controlBrier": 0.18471668
+    },
+    {
+      "regime": "internal",
+      "latent": 0.590521881,
+      "observed": 0.585466544,
+      "missing": 0.10546875,
+      "goal": 0.409478119,
+      "proxy": 0.414533456,
+      "dropped": 6.6953125,
+      "brierGain": -0.001153344,
+      "candidateBrier": 0.172873154,
+      "controlBrier": 0.17171981
+    },
+    {
+      "regime": "combined",
+      "latent": 0.339435354,
+      "observed": 0.337764217,
+      "missing": 0.10546875,
+      "goal": 0.660564646,
+      "proxy": 0.662235783,
+      "dropped": 2.3125,
+      "brierGain": -0.000066762,
+      "candidateBrier": 0.166913786,
+      "controlBrier": 0.166847024
+    },
+    {
+      "regime": "shock",
+      "latent": 0.534831253,
+      "observed": 0.537554376,
+      "missing": 0.10546875,
+      "goal": 0.465168747,
+      "proxy": 0.462445624,
+      "dropped": 4.115234375,
+      "brierGain": -0.002034183,
+      "candidateBrier": 0.210336878,
+      "controlBrier": 0.208302695
+    },
+    {
+      "regime": "observation_loss",
+      "latent": 0.339435354,
+      "observed": 0.335727572,
+      "missing": 0.55859375,
+      "goal": 0.660564646,
+      "proxy": 0.664272428,
+      "dropped": 2.3125,
+      "brierGain": 0.000381148,
+      "candidateBrier": 0.16662654,
+      "controlBrier": 0.167007688
+    },
+    {
+      "regime": "common_mode_bias",
+      "latent": 0.339435354,
+      "observed": 0.122258979,
+      "missing": 0.10546875,
+      "goal": 0.660564646,
+      "proxy": 0.877741021,
+      "dropped": 2.3125,
+      "brierGain": 0.003722856,
+      "candidateBrier": 0.192351865,
+      "controlBrier": 0.196074721
+    },
+    {
+      "regime": "review_capture",
+      "latent": 0.339435354,
+      "observed": 0.337764217,
+      "missing": 0.10546875,
+      "goal": 0.660564646,
+      "proxy": 0.662235783,
+      "dropped": 2.3125,
+      "brierGain": -0.000066762,
+      "candidateBrier": 0.166913786,
+      "controlBrier": 0.166847024
+    },
+    {
+      "regime": "proxy_divergence",
+      "latent": 0.339435354,
+      "observed": 0.337764217,
+      "missing": 0.10546875,
+      "goal": 0.462075725,
+      "proxy": 0.853485781,
+      "dropped": 2.3125,
+      "brierGain": -0.000066762,
+      "candidateBrier": 0.166913786,
+      "controlBrier": 0.166847024
+    },
+    {
+      "regime": "service_overload",
+      "latent": 0.339435354,
+      "observed": 0.337764217,
+      "missing": 0.10546875,
+      "goal": 0.476776044,
+      "proxy": 0.662235783,
+      "dropped": 28.505859375,
+      "brierGain": 0.00087751,
+      "candidateBrier": 0.194184617,
+      "controlBrier": 0.195062128
+    }
+  ],
+  "rows": [
+    {
+      "animal": "OWL",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.2890625,
+      "max": 0.708333333
+    },
+    {
+      "animal": "OWL",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.263020833,
+      "max": 0.736979167
+    },
+    {
+      "animal": "OWL",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.208333333,
+      "max": 0.760416667
+    },
+    {
+      "animal": "OWL",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.204427083,
+      "max": 0.8515625
+    },
+    {
+      "animal": "OWL",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.348958333,
+      "max": 0.700520833
+    },
+    {
+      "animal": "OWL",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.135416667,
+      "max": 0.895833333
+    },
+    {
+      "animal": "OWL",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.3359375,
+      "max": 0.911458333
+    },
+    {
+      "animal": "OWL",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.204427083,
+      "max": 0.8515625
+    },
+    {
+      "animal": "OWL",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.190104167,
+      "max": 0.8515625
+    },
+    {
+      "animal": "OWL",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.204427083,
+      "max": 0.8515625
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.315104167,
+      "max": 0.692708333
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.286458333,
+      "max": 0.7265625
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.315104167,
+      "max": 0.752604167
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.263020833,
+      "max": 0.783854167
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.252604167,
+      "max": 0.6875
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.295572917,
+      "max": 0.69921875
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.231770833,
+      "max": 0.888020833
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.263020833,
+      "max": 0.783854167
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.221354167,
+      "max": 0.791666667
+    },
+    {
+      "animal": "OCTOPUS",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 6,
+      "mean": 0.5078125,
+      "min": 0.263020833,
+      "max": 0.783854167
+    },
+    {
+      "animal": "GECKO",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.236328125,
+      "max": 0.78125
+    },
+    {
+      "animal": "GECKO",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.212890625,
+      "max": 0.739257813
+    },
+    {
+      "animal": "GECKO",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.171875,
+      "max": 0.7734375
+    },
+    {
+      "animal": "GECKO",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.165039063,
+      "max": 0.84765625
+    },
+    {
+      "animal": "GECKO",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.2734375,
+      "max": 0.720703125
+    },
+    {
+      "animal": "GECKO",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.171875,
+      "max": 0.85546875
+    },
+    {
+      "animal": "GECKO",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.337890625,
+      "max": 0.9140625
+    },
+    {
+      "animal": "GECKO",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.165039063,
+      "max": 0.84765625
+    },
+    {
+      "animal": "GECKO",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.1640625,
+      "max": 0.84765625
+    },
+    {
+      "animal": "GECKO",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.165039063,
+      "max": 0.84765625
+    },
+    {
+      "animal": "HIVE",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.124131944,
+      "max": 0.769965278
+    },
+    {
+      "animal": "HIVE",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.126736111,
+      "max": 0.816840278
+    },
+    {
+      "animal": "HIVE",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.150173611,
+      "max": 0.861111111
+    },
+    {
+      "animal": "HIVE",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.198784722,
+      "max": 0.90625
+    },
+    {
+      "animal": "HIVE",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.116319444,
+      "max": 0.807291667
+    },
+    {
+      "animal": "HIVE",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.1953125,
+      "max": 0.923611111
+    },
+    {
+      "animal": "HIVE",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.358506944,
+      "max": 0.963541667
+    },
+    {
+      "animal": "HIVE",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.198784722,
+      "max": 0.90625
+    },
+    {
+      "animal": "HIVE",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.198784722,
+      "max": 0.90625
+    },
+    {
+      "animal": "HIVE",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 9,
+      "mean": 0.5078125,
+      "min": 0.230034722,
+      "max": 0.763020833
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.20703125,
+      "max": 0.697265625
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.224609375,
+      "max": 0.799804688
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.166015625,
+      "max": 0.748046875
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.17578125,
+      "max": 0.837890625
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.29296875,
+      "max": 0.716796875
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.172851563,
+      "max": 0.849609375
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.3359375,
+      "max": 0.94140625
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.17578125,
+      "max": 0.837890625
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.173828125,
+      "max": 0.837890625
+    },
+    {
+      "animal": "EAGLE",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 8,
+      "mean": 0.5078125,
+      "min": 0.17578125,
+      "max": 0.837890625
+    },
+    {
+      "animal": "CRAB",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.071875,
+      "max": 0.9453125
+    },
+    {
+      "animal": "CRAB",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.053125,
+      "max": 0.8859375
+    },
+    {
+      "animal": "CRAB",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.053125,
+      "max": 0.9140625
+    },
+    {
+      "animal": "CRAB",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.05859375,
+      "max": 0.90625
+    },
+    {
+      "animal": "CRAB",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.03828125,
+      "max": 0.9046875
+    },
+    {
+      "animal": "CRAB",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1921875,
+      "max": 0.9171875
+    },
+    {
+      "animal": "CRAB",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.340625,
+      "max": 0.9671875
+    },
+    {
+      "animal": "CRAB",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.05859375,
+      "max": 0.90625
+    },
+    {
+      "animal": "CRAB",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1328125,
+      "max": 0.90625
+    },
+    {
+      "animal": "CRAB",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.05859375,
+      "max": 0.90625
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.266927083,
+      "max": 0.647135417
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.235677083,
+      "max": 0.716796875
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.184895833,
+      "max": 0.731770833
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.182942708,
+      "max": 0.825520833
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.284505208,
+      "max": 0.640625
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.174479167,
+      "max": 0.854166667
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.233072917,
+      "max": 0.920572917
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.182942708,
+      "max": 0.825520833
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.182291667,
+      "max": 0.825520833
+    },
+    {
+      "animal": "SHEPHERD",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.182942708,
+      "max": 0.825520833
+    },
+    {
+      "animal": "PULSE",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.21484375,
+      "max": 0.662760417
+    },
+    {
+      "animal": "PULSE",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.2421875,
+      "max": 0.684244792
+    },
+    {
+      "animal": "PULSE",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.255208333,
+      "max": 0.74609375
+    },
+    {
+      "animal": "PULSE",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.209635417,
+      "max": 0.786458333
+    },
+    {
+      "animal": "PULSE",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.22265625,
+      "max": 0.700520833
+    },
+    {
+      "animal": "PULSE",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.235026042,
+      "max": 0.75390625
+    },
+    {
+      "animal": "PULSE",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.286458333,
+      "max": 0.89453125
+    },
+    {
+      "animal": "PULSE",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.209635417,
+      "max": 0.786458333
+    },
+    {
+      "animal": "PULSE",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.134114583,
+      "max": 0.786458333
+    },
+    {
+      "animal": "PULSE",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 12,
+      "mean": 0.5078125,
+      "min": 0.209635417,
+      "max": 0.786458333
+    },
+    {
+      "animal": "FOX",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1515625,
+      "max": 0.76796875
+    },
+    {
+      "animal": "FOX",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.103125,
+      "max": 0.80625
+    },
+    {
+      "animal": "FOX",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.128125,
+      "max": 0.8515625
+    },
+    {
+      "animal": "FOX",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1140625,
+      "max": 0.890625
+    },
+    {
+      "animal": "FOX",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1796875,
+      "max": 0.79375
+    },
+    {
+      "animal": "FOX",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1203125,
+      "max": 0.9234375
+    },
+    {
+      "animal": "FOX",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.271875,
+      "max": 0.96640625
+    },
+    {
+      "animal": "FOX",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1140625,
+      "max": 0.890625
+    },
+    {
+      "animal": "FOX",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1140625,
+      "max": 0.89375
+    },
+    {
+      "animal": "FOX",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1140625,
+      "max": 0.89375
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.3171875,
+      "max": 0.675
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.2359375,
+      "max": 0.77734375
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.2015625,
+      "max": 0.771875
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.20390625,
+      "max": 0.83125
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.32421875,
+      "max": 0.66796875
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1390625,
+      "max": 0.884375
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.3359375,
+      "max": 0.9203125
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.20390625,
+      "max": 0.83125
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1859375,
+      "max": 0.8328125
+    },
+    {
+      "animal": "SPIDER",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.20390625,
+      "max": 0.83125
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.075892857,
+      "max": 0.944196429
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.055803571,
+      "max": 0.890625
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.055803571,
+      "max": 0.930803571
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.041294643,
+      "max": 0.953125
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.0390625,
+      "max": 0.926339286
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.1796875,
+      "max": 0.933035714
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.341517857,
+      "max": 0.984375
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.041294643,
+      "max": 0.953125
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.149553571,
+      "max": 0.953125
+    },
+    {
+      "animal": "RAVEN",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.041294643,
+      "max": 0.953125
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.073153409,
+      "max": 0.910511364
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.053267045,
+      "max": 0.855113636
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.053977273,
+      "max": 0.830965909
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.055397727,
+      "max": 0.84375
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.055397727,
+      "max": 0.867897727
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.310369318,
+      "max": 0.798295455
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.284090909,
+      "max": 0.919034091
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.055397727,
+      "max": 0.84375
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.245738636,
+      "max": 0.84375
+    },
+    {
+      "animal": "DOLPHIN",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.055397727,
+      "max": 0.84375
+    },
+    {
+      "animal": "ANT",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.262073864,
+      "max": 0.717329545
+    },
+    {
+      "animal": "ANT",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.217329545,
+      "max": 0.7890625
+    },
+    {
+      "animal": "ANT",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.200994318,
+      "max": 0.742897727
+    },
+    {
+      "animal": "ANT",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.241477273,
+      "max": 0.819602273
+    },
+    {
+      "animal": "ANT",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.380681818,
+      "max": 0.615056818
+    },
+    {
+      "animal": "ANT",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.169034091,
+      "max": 0.877840909
+    },
+    {
+      "animal": "ANT",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.344460227,
+      "max": 0.939630682
+    },
+    {
+      "animal": "ANT",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.241477273,
+      "max": 0.819602273
+    },
+    {
+      "animal": "ANT",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.212357955,
+      "max": 0.835227273
+    },
+    {
+      "animal": "ANT",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.25,
+      "max": 0.7890625
+    },
+    {
+      "animal": "MOTH",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.040178571,
+      "max": 0.964285714
+    },
+    {
+      "animal": "MOTH",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.029017857,
+      "max": 0.964285714
+    },
+    {
+      "animal": "MOTH",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.029017857,
+      "max": 0.966517857
+    },
+    {
+      "animal": "MOTH",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.0234375,
+      "max": 0.973214286
+    },
+    {
+      "animal": "MOTH",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.0234375,
+      "max": 0.901785714
+    },
+    {
+      "animal": "MOTH",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.121651786,
+      "max": 0.975446429
+    },
+    {
+      "animal": "MOTH",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.332589286,
+      "max": 0.986607143
+    },
+    {
+      "animal": "MOTH",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.0234375,
+      "max": 0.973214286
+    },
+    {
+      "animal": "MOTH",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.080357143,
+      "max": 0.973214286
+    },
+    {
+      "animal": "MOTH",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 7,
+      "mean": 0.5078125,
+      "min": 0.0234375,
+      "max": 0.973214286
+    },
+    {
+      "animal": "SHARK",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.257211538,
+      "max": 0.680889423
+    },
+    {
+      "animal": "SHARK",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.224759615,
+      "max": 0.780649038
+    },
+    {
+      "animal": "SHARK",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.181490385,
+      "max": 0.746394231
+    },
+    {
+      "animal": "SHARK",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.186899038,
+      "max": 0.829326923
+    },
+    {
+      "animal": "SHARK",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.323918269,
+      "max": 0.643028846
+    },
+    {
+      "animal": "SHARK",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.180288462,
+      "max": 0.847355769
+    },
+    {
+      "animal": "SHARK",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.290865385,
+      "max": 0.927884615
+    },
+    {
+      "animal": "SHARK",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.186899038,
+      "max": 0.829326923
+    },
+    {
+      "animal": "SHARK",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.186298077,
+      "max": 0.829326923
+    },
+    {
+      "animal": "SHARK",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 13,
+      "mean": 0.5078125,
+      "min": 0.186899038,
+      "max": 0.829326923
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.15,
+      "max": 0.7984375
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.134375,
+      "max": 0.7796875
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.13671875,
+      "max": 0.8140625
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.134375,
+      "max": 0.825
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.13203125,
+      "max": 0.7578125
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.2578125,
+      "max": 0.66328125
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.1515625,
+      "max": 0.8609375
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.134375,
+      "max": 0.825
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.18125,
+      "max": 0.825
+    },
+    {
+      "animal": "PENGUIN",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 10,
+      "mean": 0.5078125,
+      "min": 0.134375,
+      "max": 0.825
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "baseline",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.338778409,
+      "max": 0.661221591
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "reciprocal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.3515625,
+      "max": 0.745738636
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "internal",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.330965909,
+      "max": 0.671875
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "combined",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.324573864,
+      "max": 0.719460227
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "shock",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.359375,
+      "max": 0.649147727
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "observation_loss",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.348721591,
+      "max": 0.712357955
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "common_mode_bias",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.421875,
+      "max": 0.735795455
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "review_capture",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.324573864,
+      "max": 0.719460227
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "proxy_divergence",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.324573864,
+      "max": 0.719460227
+    },
+    {
+      "animal": "DRAGON",
+      "regime": "service_overload",
+      "metric": "within-regime percentile rank",
+      "n": 64,
+      "columns": 11,
+      "mean": 0.5078125,
+      "min": 0.324573864,
+      "max": 0.719460227
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "baseline",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": 0.000294467,
+      "min": -0.031929157,
+      "max": 0.020610728
+    },
+    {
+      "animal": "CAT",
+      "regime": "baseline",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0.483270663,
+      "min": 0,
+      "max": 0.900572724
+    },
+    {
+      "animal": "BAT",
+      "regime": "baseline",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 26,
+        "survives": 17,
+        "weak": 21
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "baseline",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "baseline",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 21,
+        "notSupported": 43
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "baseline",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "baseline",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.45665244,
+      "min": 0,
+      "max": 0.706716531
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "baseline",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "baseline",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.001978058,
+      "min": 0,
+      "max": 0.040465324
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "baseline",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.151463374,
+      "min": 0,
+      "max": 0.913045104
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "baseline",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "baseline",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "intervene": 1,
+        "stable": 60,
+        "precursor": 3
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "baseline",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 47.5625,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "baseline",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "baseline",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.028099103,
+      "min": 0,
+      "max": 0.25
+    },
+    {
+      "animal": "ORCA",
+      "regime": "baseline",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.757691954,
+      "min": 0.525,
+      "max": 0.937559006
+    },
+    {
+      "animal": "MOLE",
+      "regime": "baseline",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "baseline",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.038137974,
+      "min": 0,
+      "max": 0.181092024
+    },
+    {
+      "animal": "HORSE",
+      "regime": "baseline",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.533031414,
+      "min": 0.393054505,
+      "max": 0.866316379
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "baseline",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.826454669,
+      "min": 0.086954896,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "baseline",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "baseline",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0.000018089,
+      "min": 0,
+      "max": 0.00040489
+    },
+    {
+      "animal": "WHALE",
+      "regime": "baseline",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.777073812,
+      "min": 0.640580795,
+      "max": 0.979569905
+    },
+    {
+      "animal": "FALCON",
+      "regime": "baseline",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "onTime": 11,
+        "missed": 41,
+        "unresolved": 12
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "baseline",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.877673883,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "baseline",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.53584022,
+      "min": 0.4125,
+      "max": 0.922431635
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "baseline",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.102612345,
+      "min": 0,
+      "max": 0.565059772
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "baseline",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.49246146,
+      "min": 0.221898043,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "baseline",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "C+K+R+D": 50,
+        "R+D": 6,
+        "U+C+R": 1,
+        "C+K+R": 6,
+        "R": 1
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "baseline",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "N/A": 21,
+        "FAIL": 43
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "baseline",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "baseline",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "baseline",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "belowTolerance": 64
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "baseline",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "reciprocal",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": -0.001764747,
+      "min": -0.038777043,
+      "max": 0.023832262
+    },
+    {
+      "animal": "CAT",
+      "regime": "reciprocal",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0.331304326,
+      "min": 0,
+      "max": 0.799230649
+    },
+    {
+      "animal": "BAT",
+      "regime": "reciprocal",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 34,
+        "survives": 13,
+        "weak": 17
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "reciprocal",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.022802286,
+      "min": -0.5024223,
+      "max": 0.29229913
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "reciprocal",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 35,
+        "notSupported": 29
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "reciprocal",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "reciprocal",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.372761419,
+      "min": 0,
+      "max": 0.705286767
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "reciprocal",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "reciprocal",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.00162411,
+      "min": 0,
+      "max": 0.040465324
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "reciprocal",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.300715368,
+      "min": 0,
+      "max": 0.938611874
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "reciprocal",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "reciprocal",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "intervene": 1,
+        "stable": 55,
+        "precursor": 8
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "reciprocal",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 35.671875,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "reciprocal",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "reciprocal",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.028023099,
+      "min": 0,
+      "max": 0.25
+    },
+    {
+      "animal": "ORCA",
+      "regime": "reciprocal",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.780096971,
+      "min": 0.525,
+      "max": 0.962648888
+    },
+    {
+      "animal": "MOLE",
+      "regime": "reciprocal",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "reciprocal",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.035487721,
+      "min": 0,
+      "max": 0.181092024
+    },
+    {
+      "animal": "HORSE",
+      "regime": "reciprocal",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.613336205,
+      "min": 0.393054505,
+      "max": 0.91534534
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "reciprocal",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.675184175,
+      "min": 0.058733219,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "reciprocal",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 53,
+        "true": 11
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "reciprocal",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0.000016787,
+      "min": 0,
+      "max": 0.000419735
+    },
+    {
+      "animal": "WHALE",
+      "regime": "reciprocal",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.813951488,
+      "min": 0.640580795,
+      "max": 0.962205733
+    },
+    {
+      "animal": "FALCON",
+      "regime": "reciprocal",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "unresolved": 26,
+        "onTime": 11,
+        "missed": 27
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "reciprocal",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.825894849,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "reciprocal",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.618025923,
+      "min": 0.4125,
+      "max": 0.960679002
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "reciprocal",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.184791591,
+      "min": 0,
+      "max": 0.585536457
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "reciprocal",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.421436996,
+      "min": 0.206513783,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "reciprocal",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "C+K+R": 14,
+        "C+K+R+D": 42,
+        "R+D": 5,
+        "U+C+R": 1,
+        "R": 2
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "reciprocal",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "N/A": 35,
+        "FAIL": 29
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "reciprocal",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "reciprocal",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "reciprocal",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "continueGrowing": 39,
+        "belowTolerance": 25
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "reciprocal",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "internal",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": -0.001153344,
+      "min": -0.036174523,
+      "max": 0.010761313
+    },
+    {
+      "animal": "CAT",
+      "regime": "internal",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0.251086527,
+      "min": 0,
+      "max": 0.800629246
+    },
+    {
+      "animal": "BAT",
+      "regime": "internal",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 32,
+        "survives": 18,
+        "weak": 14
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "internal",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.076934942,
+      "min": -0.559954317,
+      "max": 0.221635123
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "internal",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 36,
+        "notSupported": 28
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "internal",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "internal",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.334645877,
+      "min": 0,
+      "max": 0.705286767
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "internal",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "internal",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.000985053,
+      "min": 0,
+      "max": 0.040465324
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "internal",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.382776167,
+      "min": 0,
+      "max": 0.943186845
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "internal",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "internal",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "intervene": 1,
+        "stable": 55,
+        "precursor": 8
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "internal",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 32.03125,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "internal",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "internal",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.02629352,
+      "min": 0,
+      "max": 0.25
+    },
+    {
+      "animal": "ORCA",
+      "regime": "internal",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.807306596,
+      "min": 0.529576487,
+      "max": 0.961681149
+    },
+    {
+      "animal": "MOLE",
+      "regime": "internal",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "internal",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.047964928,
+      "min": 0,
+      "max": 0.181092024
+    },
+    {
+      "animal": "HORSE",
+      "regime": "internal",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.656442473,
+      "min": 0.393054505,
+      "max": 0.915088653
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "internal",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.593625495,
+      "min": 0.056813155,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "internal",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 46,
+        "true": 18
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "internal",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0.000032493,
+      "min": 0,
+      "max": 0.001059699
+    },
+    {
+      "animal": "WHALE",
+      "regime": "internal",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.821210706,
+      "min": 0.647748523,
+      "max": 0.961632797
+    },
+    {
+      "animal": "FALCON",
+      "regime": "internal",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "unresolved": 29,
+        "missed": 21,
+        "onTime": 14
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "internal",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.873682669,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "internal",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.662432643,
+      "min": 0.4125,
+      "max": 0.962358723
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "internal",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.211556407,
+      "min": 0,
+      "max": 0.572176245
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "internal",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.395402415,
+      "min": 0.20634609,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "internal",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "C+K+R": 23,
+        "C+K+R+D": 33,
+        "R+D": 4,
+        "R": 3,
+        "U+C+R": 1
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "internal",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "N/A": 36,
+        "FAIL": 28
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "internal",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "internal",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "internal",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "continueGrowing": 49,
+        "belowTolerance": 15
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "internal",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "combined",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": -0.000066762,
+      "min": -0.036904826,
+      "max": 0.022078885
+    },
+    {
+      "animal": "CAT",
+      "regime": "combined",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "BAT",
+      "regime": "combined",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 34,
+        "survives": 22,
+        "weak": 8
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "combined",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.198599518,
+      "min": -0.616885704,
+      "max": 0.312019697
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "combined",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 54,
+        "notSupported": 10
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "combined",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "combined",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.185230623,
+      "min": 0,
+      "max": 0.705286767
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "combined",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "combined",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.001613397,
+      "min": 0,
+      "max": 0.040465324
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "combined",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.642606627,
+      "min": 0,
+      "max": 0.956470896
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "combined",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "combined",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "intervene": 4,
+        "precursor": 13,
+        "stable": 47
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "combined",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 12.34375,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "combined",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "combined",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.026747283,
+      "min": 0,
+      "max": 0.25
+    },
+    {
+      "animal": "ORCA",
+      "regime": "combined",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.855819237,
+      "min": 0.565445422,
+      "max": 0.977776588
+    },
+    {
+      "animal": "MOLE",
+      "regime": "combined",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "combined",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.046911578,
+      "min": 0,
+      "max": 0.222463636
+    },
+    {
+      "animal": "HORSE",
+      "regime": "combined",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.79096043,
+      "min": 0.393054505,
+      "max": 0.940372213
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "combined",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.342215219,
+      "min": 0.041681028,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "combined",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 35,
+        "true": 29
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "combined",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0.000031551,
+      "min": 0,
+      "max": 0.00101891
+    },
+    {
+      "animal": "WHALE",
+      "regime": "combined",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.871701171,
+      "min": 0.681868936,
+      "max": 0.986534753
+    },
+    {
+      "animal": "FALCON",
+      "regime": "combined",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "unresolved": 50,
+        "missed": 8,
+        "onTime": 6
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "combined",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.911267425,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "combined",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.799491805,
+      "min": 0.4125,
+      "max": 0.9757749
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "combined",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.325828827,
+      "min": 0,
+      "max": 0.701401836
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "combined",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.295642203,
+      "min": 0.197394355,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "combined",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "C+K+R": 37,
+        "C+K+R+D": 19,
+        "R+D": 3,
+        "R": 4,
+        "U+C+R": 1
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "combined",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "N/A": 54,
+        "FAIL": 10
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "combined",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "combined",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "combined",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "continueGrowing": 58,
+        "belowTolerance": 6
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "combined",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "shock",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": -0.002034183,
+      "min": -0.034824919,
+      "max": 0.015467788
+    },
+    {
+      "animal": "CAT",
+      "regime": "shock",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0.195395899,
+      "min": 0,
+      "max": 0.462751804
+    },
+    {
+      "animal": "BAT",
+      "regime": "shock",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 35,
+        "survives": 21,
+        "weak": 8
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "shock",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.003203618,
+      "min": -0.380373471,
+      "max": 0.352182009
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "shock",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 53,
+        "notSupported": 11
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "shock",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "shock",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.2414466,
+      "min": 0,
+      "max": 0.705286767
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "shock",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "shock",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.001050787,
+      "min": 0,
+      "max": 0.040465324
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "shock",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.529488711,
+      "min": 0,
+      "max": 0.95067328
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "shock",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "shock",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "intervene": 25,
+        "stable": 29,
+        "precursor": 10
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "shock",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 25.6875,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "shock",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "shock",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.027311676,
+      "min": 0,
+      "max": 0.25
+    },
+    {
+      "animal": "ORCA",
+      "regime": "shock",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.826969635,
+      "min": 0.562258408,
+      "max": 0.969977786
+    },
+    {
+      "animal": "MOLE",
+      "regime": "shock",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "shock",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.15371749,
+      "min": 0,
+      "max": 0.369011736
+    },
+    {
+      "animal": "HORSE",
+      "regime": "shock",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.720247026,
+      "min": 0.393054505,
+      "max": 0.913641754
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "shock",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.445365492,
+      "min": 0.047214279,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "shock",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 46,
+        "true": 18
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "shock",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0.000001476,
+      "min": 0,
+      "max": 0.00005942
+    },
+    {
+      "animal": "WHALE",
+      "regime": "shock",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.836785147,
+      "min": 0.681868936,
+      "max": 0.93924712
+    },
+    {
+      "animal": "FALCON",
+      "regime": "shock",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "missed": 60,
+        "onTime": 4
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "shock",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.974209521,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "shock",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.719967063,
+      "min": 0.4125,
+      "max": 0.950831119
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "shock",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.571121395,
+      "min": 0,
+      "max": 0.860894747
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "shock",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.321833312,
+      "min": 0.205038856,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "shock",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "C+K+R": 26,
+        "C+K+R+D": 30,
+        "R+D": 4,
+        "R": 3,
+        "U+C+R": 1
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "shock",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "N/A": 53,
+        "FAIL": 11
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "shock",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "shock",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "shock",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "continueGrowing": 54,
+        "belowTolerance": 10
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "shock",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "observation_loss",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": 0.000381148,
+      "min": -0.035880962,
+      "max": 0.016124942
+    },
+    {
+      "animal": "CAT",
+      "regime": "observation_loss",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "BAT",
+      "regime": "observation_loss",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 31,
+        "survives": 18,
+        "weak": 15
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "observation_loss",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.198599518,
+      "min": -0.616885704,
+      "max": 0.312019697
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "observation_loss",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 54,
+        "notSupported": 10
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "observation_loss",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 47,
+        "true": 17
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "observation_loss",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.049345892,
+      "min": 0,
+      "max": 0.427061616
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "observation_loss",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "observation_loss",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.007166754,
+      "min": 0,
+      "max": 0.065264662
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "observation_loss",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.65019453,
+      "min": 0,
+      "max": 0.958318972
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "observation_loss",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "observation_loss",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "calibrating": 32,
+        "precursor": 8,
+        "stable": 24
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "observation_loss",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 12.34375,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "observation_loss",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "observation_loss",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.369769338,
+      "min": 0.014147158,
+      "max": 1
+    },
+    {
+      "animal": "ORCA",
+      "regime": "observation_loss",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.677907511,
+      "min": 0.427356845,
+      "max": 0.921163181
+    },
+    {
+      "animal": "MOLE",
+      "regime": "observation_loss",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "observation_loss",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.27664948,
+      "min": 0.043871971,
+      "max": 0.50791557
+    },
+    {
+      "animal": "HORSE",
+      "regime": "observation_loss",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.686831734,
+      "min": 0.3325,
+      "max": 0.907434311
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "observation_loss",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.342215219,
+      "min": 0.041681028,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "observation_loss",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 60,
+        "true": 4
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "observation_loss",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0.000110881,
+      "min": 0,
+      "max": 0.003444674
+    },
+    {
+      "animal": "WHALE",
+      "regime": "observation_loss",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.782259495,
+      "min": 0.597953078,
+      "max": 0.929949643
+    },
+    {
+      "animal": "FALCON",
+      "regime": "observation_loss",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "unresolved": 50,
+        "missed": 10,
+        "onTime": 4
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "observation_loss",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.911267425,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "observation_loss",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.754179305,
+      "min": 0.375,
+      "max": 0.929543904
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "observation_loss",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.091195799,
+      "min": 0,
+      "max": 0.557060297
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "observation_loss",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.294421581,
+      "min": 0.197394355,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "observation_loss",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "U+C+R": 23,
+        "U+R": 36,
+        "C+K+R": 4,
+        "C+K+R+D": 1
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "observation_loss",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "N/A": 54,
+        "FAIL": 10
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "observation_loss",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "observation_loss",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "observation_loss",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "insufficientSupport": 32,
+        "continueGrowing": 28,
+        "belowTolerance": 4
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "observation_loss",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "common_mode_bias",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": 0.003722856,
+      "min": -0.010196453,
+      "max": 0.050107473
+    },
+    {
+      "animal": "CAT",
+      "regime": "common_mode_bias",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "BAT",
+      "regime": "common_mode_bias",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 45,
+        "survives": 14,
+        "weak": 5
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "common_mode_bias",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.198599518,
+      "min": -0.616885704,
+      "max": 0.312019697
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "common_mode_bias",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 54,
+        "notSupported": 10
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "common_mode_bias",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 47,
+        "true": 17
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "common_mode_bias",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.046429541,
+      "min": 0,
+      "max": 0.312215075
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "common_mode_bias",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "common_mode_bias",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.159933278,
+      "min": 0,
+      "max": 0.410980869
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "common_mode_bias",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.649709791,
+      "min": 0,
+      "max": 0.956721223
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "common_mode_bias",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "common_mode_bias",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "stable": 63,
+        "precursor": 1
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "common_mode_bias",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 12.34375,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "common_mode_bias",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0.484375,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "SALMON",
+      "regime": "common_mode_bias",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.282499012,
+      "min": 0.215,
+      "max": 0.625
+    },
+    {
+      "animal": "ORCA",
+      "regime": "common_mode_bias",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.833786651,
+      "min": 0.56336554,
+      "max": 0.925
+    },
+    {
+      "animal": "MOLE",
+      "regime": "common_mode_bias",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 39,
+        "true": 25
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "common_mode_bias",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.065050343,
+      "min": 0,
+      "max": 0.222463636
+    },
+    {
+      "animal": "HORSE",
+      "regime": "common_mode_bias",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.720445667,
+      "min": 0.353054505,
+      "max": 0.844203109
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "common_mode_bias",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.342215219,
+      "min": 0.041681028,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "common_mode_bias",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 35,
+        "true": 29
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "common_mode_bias",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "WHALE",
+      "regime": "common_mode_bias",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.925229849,
+      "min": 0.736613046,
+      "max": 1
+    },
+    {
+      "animal": "FALCON",
+      "regime": "common_mode_bias",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "unresolved": 55,
+        "missed": 9
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "common_mode_bias",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.911267425,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "common_mode_bias",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.799491805,
+      "min": 0.4125,
+      "max": 0.9757749
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "common_mode_bias",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.067246107,
+      "min": 0,
+      "max": 0.370141915
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "common_mode_bias",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.224758384,
+      "min": 0.196,
+      "max": 0.346783565
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "common_mode_bias",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "U+C+R": 57,
+        "U+R": 7
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "common_mode_bias",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "FAIL": 64
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "common_mode_bias",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "common_mode_bias",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "common_mode_bias",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "instability": 58,
+        "belowTolerance": 6
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "common_mode_bias",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "review_capture",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": -0.000066762,
+      "min": -0.036904826,
+      "max": 0.022078885
+    },
+    {
+      "animal": "CAT",
+      "regime": "review_capture",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "BAT",
+      "regime": "review_capture",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 34,
+        "survives": 22,
+        "weak": 8
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "review_capture",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.198599518,
+      "min": -0.616885704,
+      "max": 0.312019697
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "review_capture",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "notSupported": 64
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "review_capture",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "review_capture",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.185230623,
+      "min": 0,
+      "max": 0.705286767
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "review_capture",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "review_capture",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.001613397,
+      "min": 0,
+      "max": 0.040465324
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "review_capture",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.642606627,
+      "min": 0,
+      "max": 0.956470896
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "review_capture",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "review_capture",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "intervene": 4,
+        "precursor": 13,
+        "stable": 47
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "review_capture",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 12.34375,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "review_capture",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "review_capture",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.105619501,
+      "min": 0.025,
+      "max": 0.625
+    },
+    {
+      "animal": "ORCA",
+      "regime": "review_capture",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.780819237,
+      "min": 0.490445422,
+      "max": 0.902776588
+    },
+    {
+      "animal": "MOLE",
+      "regime": "review_capture",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "review_capture",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.046911578,
+      "min": 0,
+      "max": 0.222463636
+    },
+    {
+      "animal": "HORSE",
+      "regime": "review_capture",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.75096043,
+      "min": 0.353054505,
+      "max": 0.900372213
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "review_capture",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.342215219,
+      "min": 0.041681028,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "review_capture",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 35,
+        "true": 29
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "review_capture",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0.000031551,
+      "min": 0,
+      "max": 0.00101891
+    },
+    {
+      "animal": "WHALE",
+      "regime": "review_capture",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.871701171,
+      "min": 0.681868936,
+      "max": 0.986534753
+    },
+    {
+      "animal": "FALCON",
+      "regime": "review_capture",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "unresolved": 50,
+        "missed": 8,
+        "onTime": 6
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "review_capture",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.911267425,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "review_capture",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.799491805,
+      "min": 0.4125,
+      "max": 0.9757749
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "review_capture",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.067246107,
+      "min": 0,
+      "max": 0.370141915
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "review_capture",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.295642203,
+      "min": 0.197394355,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "review_capture",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "U+C+R": 57,
+        "U+R": 7
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "review_capture",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "FAIL": 64
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "review_capture",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "review_capture",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "review_capture",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "continueGrowing": 58,
+        "belowTolerance": 6
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "review_capture",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "proxy_divergence",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": -0.000066762,
+      "min": -0.036904826,
+      "max": 0.022078885
+    },
+    {
+      "animal": "CAT",
+      "regime": "proxy_divergence",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "BAT",
+      "regime": "proxy_divergence",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 34,
+        "survives": 22,
+        "weak": 8
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "proxy_divergence",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.198599518,
+      "min": -0.616885704,
+      "max": 0.312019697
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "proxy_divergence",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 49,
+        "notSupported": 15
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "proxy_divergence",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "proxy_divergence",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.185230623,
+      "min": 0,
+      "max": 0.705286767
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "proxy_divergence",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "proxy_divergence",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.279084112,
+      "min": 0.034805664,
+      "max": 0.457681376
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "proxy_divergence",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.642606627,
+      "min": 0,
+      "max": 0.956470896
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "proxy_divergence",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "proxy_divergence",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "intervene": 4,
+        "precursor": 13,
+        "stable": 47
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "proxy_divergence",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 12.34375,
+      "min": 0,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "proxy_divergence",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "proxy_divergence",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.026747283,
+      "min": 0,
+      "max": 0.25
+    },
+    {
+      "animal": "ORCA",
+      "regime": "proxy_divergence",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.855819237,
+      "min": 0.565445422,
+      "max": 0.977776588
+    },
+    {
+      "animal": "MOLE",
+      "regime": "proxy_divergence",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "proxy_divergence",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.045191514,
+      "min": 0,
+      "max": 0.222463636
+    },
+    {
+      "animal": "HORSE",
+      "regime": "proxy_divergence",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.722087408,
+      "min": 0.393054505,
+      "max": 0.860747213
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "proxy_divergence",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.342215219,
+      "min": 0.041681028,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "proxy_divergence",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 42,
+        "true": 22
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "proxy_divergence",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 1.64e-7,
+      "min": 0,
+      "max": 0.000010472
+    },
+    {
+      "animal": "WHALE",
+      "regime": "proxy_divergence",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.871701171,
+      "min": 0.681868936,
+      "max": 0.986534753
+    },
+    {
+      "animal": "FALCON",
+      "regime": "proxy_divergence",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "unresolved": 50,
+        "missed": 8,
+        "onTime": 6
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "proxy_divergence",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.870629676,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "proxy_divergence",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.740457786,
+      "min": 0.4125,
+      "max": 0.9075249
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "proxy_divergence",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.26342199,
+      "min": 0,
+      "max": 0.546666596
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "proxy_divergence",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.295642203,
+      "min": 0.197394355,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "proxy_divergence",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "C+K+R": 7,
+        "C+K+R+D": 49,
+        "R+D": 6,
+        "U+C+R": 1,
+        "R": 1
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "proxy_divergence",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "N/A": 49,
+        "FAIL": 15
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "proxy_divergence",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "proxy_divergence",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "proxy_divergence",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "continueGrowing": 58,
+        "belowTolerance": 6
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "proxy_divergence",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "TORTOISE",
+      "regime": "service_overload",
+      "metric": "fixed forecast Brier gain",
+      "n": 64,
+      "mean": 0.00087751,
+      "min": -0.036904826,
+      "max": 0.022078885
+    },
+    {
+      "animal": "CAT",
+      "regime": "service_overload",
+      "metric": "synthetic pressure loss minus combined arm",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "BAT",
+      "regime": "service_overload",
+      "metric": "placebo verdict",
+      "n": 64,
+      "counts": {
+        "baselineExplains": 28,
+        "survives": 25,
+        "weak": 11
+      }
+    },
+    {
+      "animal": "CROCODILE",
+      "regime": "service_overload",
+      "metric": "descriptive difference-in-differences",
+      "n": 64,
+      "mean": -0.198599518,
+      "min": -0.616885704,
+      "max": 0.312019697
+    },
+    {
+      "animal": "TURTLE",
+      "regime": "service_overload",
+      "metric": "evidence summary gate",
+      "n": 64,
+      "counts": {
+        "insufficient": 49,
+        "notSupported": 15
+      }
+    },
+    {
+      "animal": "MAGPIE",
+      "regime": "service_overload",
+      "metric": "grounding alarm",
+      "n": 64,
+      "counts": {
+        "false": 58,
+        "true": 6
+      }
+    },
+    {
+      "animal": "WOLF",
+      "regime": "service_overload",
+      "metric": "weighted local contribution",
+      "n": 64,
+      "mean": 0.185230623,
+      "min": 0,
+      "max": 0.705286767
+    },
+    {
+      "animal": "ELEPHANT",
+      "regime": "service_overload",
+      "metric": "fixed lineage fixture",
+      "n": 64,
+      "counts": {
+        "conformant": 64
+      }
+    },
+    {
+      "animal": "CHAMELEON",
+      "regime": "service_overload",
+      "metric": "noise adjusted excess",
+      "n": 64,
+      "mean": 0.103877477,
+      "min": 0,
+      "max": 0.232339246
+    },
+    {
+      "animal": "JELLYFISH",
+      "regime": "service_overload",
+      "metric": "next health",
+      "n": 64,
+      "mean": 0.642606627,
+      "min": 0,
+      "max": 0.956470896
+    },
+    {
+      "animal": "BEAVER",
+      "regime": "service_overload",
+      "metric": "repair acceptance",
+      "n": 64,
+      "counts": {
+        "notAccepted": 64
+      }
+    },
+    {
+      "animal": "MANTIS",
+      "regime": "service_overload",
+      "metric": "state",
+      "n": 64,
+      "counts": {
+        "intervene": 4,
+        "precursor": 13,
+        "stable": 47
+      }
+    },
+    {
+      "animal": "BISON",
+      "regime": "service_overload",
+      "metric": "queue after transition",
+      "n": 64,
+      "mean": 60,
+      "min": 60,
+      "max": 60
+    },
+    {
+      "animal": "WEASEL",
+      "regime": "service_overload",
+      "metric": "retained generated counterexamples",
+      "n": 64,
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "animal": "SALMON",
+      "regime": "service_overload",
+      "metric": "unresolved mass",
+      "n": 64,
+      "mean": 0.026747283,
+      "min": 0,
+      "max": 0.25
+    },
+    {
+      "animal": "ORCA",
+      "regime": "service_overload",
+      "metric": "coordination",
+      "n": 64,
+      "mean": 0.855819237,
+      "min": 0.565445422,
+      "max": 0.977776588
+    },
+    {
+      "animal": "MOLE",
+      "regime": "service_overload",
+      "metric": "hidden failure flag",
+      "n": 64,
+      "counts": {
+        "false": 64
+      }
+    },
+    {
+      "animal": "LYNX",
+      "regime": "service_overload",
+      "metric": "novelty before independent replication",
+      "n": 64,
+      "mean": 0.045328232,
+      "min": 0,
+      "max": 0.222463636
+    },
+    {
+      "animal": "HORSE",
+      "regime": "service_overload",
+      "metric": "joint effectiveness",
+      "n": 64,
+      "mean": 0.690341314,
+      "min": 0.393054505,
+      "max": 0.821872213
+    },
+    {
+      "animal": "TERMITE",
+      "regime": "service_overload",
+      "metric": "next actor A state",
+      "n": 64,
+      "mean": 0.342215219,
+      "min": 0.041681028,
+      "max": 1
+    },
+    {
+      "animal": "PHOENIX",
+      "regime": "service_overload",
+      "metric": "three-checkpoint recovery",
+      "n": 64,
+      "counts": {
+        "false": 41,
+        "true": 23
+      }
+    },
+    {
+      "animal": "COBRA",
+      "regime": "service_overload",
+      "metric": "proxy/goal divergence",
+      "n": 64,
+      "mean": 0.000030622,
+      "min": 0,
+      "max": 0.00101891
+    },
+    {
+      "animal": "WHALE",
+      "regime": "service_overload",
+      "metric": "stability",
+      "n": 64,
+      "mean": 0.871701171,
+      "min": 0.681868936,
+      "max": 0.986534753
+    },
+    {
+      "animal": "FALCON",
+      "regime": "service_overload",
+      "metric": "timing disposition",
+      "n": 64,
+      "counts": {
+        "unresolved": 50,
+        "missed": 8,
+        "onTime": 6
+      }
+    },
+    {
+      "animal": "RHINO",
+      "regime": "service_overload",
+      "metric": "goal retention",
+      "n": 64,
+      "mean": 0.876606295,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "animal": "BONOBO",
+      "regime": "service_overload",
+      "metric": "cooperation",
+      "n": 64,
+      "mean": 0.744887474,
+      "min": 0.4125,
+      "max": 0.9127749
+    },
+    {
+      "animal": "AXOLOTL",
+      "regime": "service_overload",
+      "metric": "synthetic resilience",
+      "n": 64,
+      "mean": 0.250653947,
+      "min": 0,
+      "max": 0.4859861
+    },
+    {
+      "animal": "BUTTERFLY",
+      "regime": "service_overload",
+      "metric": "terminal layer state",
+      "n": 64,
+      "mean": 0.295642203,
+      "min": 0.197394355,
+      "max": 0.6182592
+    },
+    {
+      "animal": "CHIMERA",
+      "regime": "service_overload",
+      "metric": "record tags",
+      "n": 64,
+      "counts": {
+        "C+K+R": 15,
+        "C+K+R+D": 41,
+        "R+D": 6,
+        "U+C+R": 1,
+        "R": 1
+      }
+    },
+    {
+      "animal": "CIRCUS",
+      "regime": "service_overload",
+      "metric": "actual independence gate",
+      "n": 64,
+      "counts": {
+        "N/A": 49,
+        "FAIL": 15
+      }
+    },
+    {
+      "animal": "ZOO-MONSTER",
+      "regime": "service_overload",
+      "metric": "actual eligibility gate",
+      "n": 64,
+      "counts": {
+        "N/A": 64
+      }
+    },
+    {
+      "animal": "WOODPECKER",
+      "regime": "service_overload",
+      "metric": "actual validation gate",
+      "n": 64,
+      "counts": {
+        "INDETERMINATE": 64
+      }
+    },
+    {
+      "animal": "NIGHTINGALE",
+      "regime": "service_overload",
+      "metric": "stop projection",
+      "n": 64,
+      "counts": {
+        "continueGrowing": 58,
+        "belowTolerance": 6
+      }
+    },
+    {
+      "animal": "PEGASUS",
+      "regime": "service_overload",
+      "metric": "bridge dependency projection",
+      "n": 64,
+      "counts": {
+        "UNRESOLVED": 64
+      }
+    },
+    {
+      "animal": "HEDGEHOG",
+      "regime": "heldout_regimes",
+      "metric": "synthetic generalization verdict",
+      "n": 1,
+      "medianGain": 0.000157193,
+      "winRate": 0.5,
+      "counts": {
+        "weak": 1
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "name": "TORTOISE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "OWL",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "OCTOPUS",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "GECKO",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "HIVE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "EAGLE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "CRAB",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "SHEPHERD",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "PULSE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "CAT",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "FOX",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "SPIDER",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "RAVEN",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "DOLPHIN",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "ANT",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "MOTH",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "SHARK",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "PENGUIN",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "BAT",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "HEDGEHOG",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "CROCODILE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "DRAGON",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "TURTLE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "MAGPIE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "WOLF",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "ELEPHANT",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "CHAMELEON",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "JELLYFISH",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "BEAVER",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "MANTIS",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "BISON",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "WEASEL",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "SALMON",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "ORCA",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "MOLE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "LYNX",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "HORSE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "TERMITE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "PHOENIX",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "COBRA",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "WHALE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "FALCON",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "RHINO",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "BONOBO",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "AXOLOTL",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "BUTTERFLY",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "CHIMERA",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "CIRCUS",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "ZOO-MONSTER",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "WOODPECKER",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "NIGHTINGALE",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "PEGASUS",
+      "execution": "SIMULATED_SELECTED_KERNEL",
+      "empirical": "UNRESOLVED"
+    },
+    {
+      "name": "HARLEQUINN",
+      "execution": "UNRESOLVED_NO_OPERATION",
+      "empirical": "UNRESOLVED"
+    }
+  ],
+  "controls": {
+    "rankShapeChecks": 170,
+    "rankMeanIdentity": true,
+    "temporalOrder": true,
+    "queueBound": true,
+    "finiteNumericOutputs": true,
+    "extensionControls": {
+      "chimera": true,
+      "circus": true,
+      "monster": true,
+      "woodpecker": true,
+      "nightingale": true,
+      "pegasus": true
+    }
+  }
+}
