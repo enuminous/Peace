@@ -14,6 +14,8 @@ An evidence-bounded research site, synthetic laboratory and proposed architectur
 
 [PEACE-ZOO-001 — published bounded execution](audits/2026-12-01-zoo/README.md) · [46-row ledger](audits/2026-12-01-zoo/roster.csv) · [Raw results](audits/2026-12-01-zoo/results.json). 1 PASS, 2 FAIL (same underlying boundary defect), 43 UNRESOLVED. Exact synthetic sweep reproduced; interactive label defect preserved in the historical report. [R2 correction and regression](audits/2026-12-01-zoo-r2/README.md): exact decimal classification; 0/84,500 mismatches and all 23 historical counterexamples corrected in the bounded regression. No full Zoo or Lean execution claimed.
 
+[R3 post-correction bounded Zoo rerun](audits/2026-12-01-zoo-r3/README.md): **2 PASS, 0 FAIL, 44 UNRESOLVED**. Legacy negative control reproduces 23 errors; corrected replay yields zero. TURTLE returns insufficient, not PASS. Overall disposition remains QUALIFIED. [Roster](audits/2026-12-01-zoo-r3/roster.csv) · [Results](audits/2026-12-01-zoo-r3/results.json) · [Replay](audits/2026-12-01-zoo-r3/run.cjs).
+
 ## Run locally
 
 Clone the repository and open `index.html` directly in a modern browser. No remote APIs, package installation, analytics, accounts or network calls are needed for the interactive panels. External links navigate to cited sources. Alternatively:
