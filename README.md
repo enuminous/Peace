@@ -16,6 +16,8 @@ An evidence-bounded research site, synthetic laboratory and proposed architectur
 
 [R3 post-correction bounded Zoo rerun](audits/2026-12-01-zoo-r3/README.md): **2 PASS, 0 FAIL, 44 UNRESOLVED**. Legacy negative control reproduces 23 errors; corrected replay yields zero. TURTLE returns insufficient, not PASS. Overall disposition remains QUALIFIED. [Roster](audits/2026-12-01-zoo-r3/roster.csv) · [Results](audits/2026-12-01-zoo-r3/results.json) · [Replay](audits/2026-12-01-zoo-r3/run.cjs).
 
+[PEACE-ZOO-SIM-001 — full-roster conditional simulation](audits/2026-12-01-zoo-sim/README.md): 52 selected operation simulations (46 main + 5 decision extensions + Pegasus), 640 matched paths, 15,360 synthetic states, 32,641 operation outputs. Harlequinn remains undefined. All empirical verdicts remain UNRESOLVED; no political or military forecasts. [Config](audits/2026-12-01-zoo-sim/config.json) · [Results](audits/2026-12-01-zoo-sim/results.json) · [Replay](audits/2026-12-01-zoo-sim/run.cjs).
+
 ## Run locally
 
 Clone the repository and open `index.html` directly in a modern browser. No remote APIs, package installation, analytics, accounts or network calls are needed for the interactive panels. External links navigate to cited sources. Alternatively:
