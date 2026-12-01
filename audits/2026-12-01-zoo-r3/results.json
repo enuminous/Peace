@@ -1,0 +1,212 @@
+{
+  "schema": "PEACE-ZOO-001-R3-v1",
+  "scope": "same four bounded Zoo kernel transcriptions; actual pinned Peace models; synthetic only",
+  "gridEvaluationsPerRevision": 84500,
+  "rows": [
+    {
+      "name": "baseline",
+      "p": 100,
+      "q": 100,
+      "stable": 6283,
+      "marginal": 624,
+      "divergent": 9993,
+      "total": 16900,
+      "oldErrors": 12,
+      "newErrors": 0
+    },
+    {
+      "name": "reciprocal",
+      "p": 100,
+      "q": 60,
+      "stable": 8441,
+      "marginal": 402,
+      "divergent": 8057,
+      "total": 16900,
+      "oldErrors": 0,
+      "newErrors": 0
+    },
+    {
+      "name": "internal",
+      "p": 80,
+      "q": 100,
+      "stable": 10033,
+      "marginal": 42,
+      "divergent": 6825,
+      "total": 16900,
+      "oldErrors": 0,
+      "newErrors": 0
+    },
+    {
+      "name": "combined",
+      "p": 80,
+      "q": 60,
+      "stable": 13279,
+      "marginal": 36,
+      "divergent": 3585,
+      "total": 16900,
+      "oldErrors": 8,
+      "newErrors": 0
+    },
+    {
+      "name": "weaker",
+      "p": 80,
+      "q": 90,
+      "stable": 10777,
+      "marginal": 3,
+      "divergent": 6120,
+      "total": 16900,
+      "oldErrors": 3,
+      "newErrors": 0
+    }
+  ],
+  "legacyNegativeControl": {
+    "mismatches": 23,
+    "falseConvergent": 12,
+    "matchesHistoricalRecord": true
+  },
+  "corrected": {
+    "mismatches": 0,
+    "findings": []
+  },
+  "cat": {
+    "fullLoss": 3621,
+    "removeReciprocalLoss": 6867,
+    "removeInternalLoss": 8459,
+    "removeReciprocalPenalty": 3246,
+    "removeInternalPenalty": 4838
+  },
+  "weasel": {
+    "anchor": [
+      20,
+      30,
+      70,
+      70
+    ],
+    "units": "hundredths, order a,d,b,c",
+    "budget": 1,
+    "anchorNeighborhoodCases": 43,
+    "legacyRetained": [
+      {
+        "name": "baseline",
+        "a": 20,
+        "d": 30,
+        "b": 70,
+        "c": 80,
+        "p": 100,
+        "q": 100,
+        "exact": "Marginal",
+        "actual": "Convergent",
+        "changedKeys": 1,
+        "severity": 1,
+        "cost": 1,
+        "reproducibility": 1
+      },
+      {
+        "name": "baseline",
+        "a": 20,
+        "d": 30,
+        "b": 80,
+        "c": 70,
+        "p": 100,
+        "q": 100,
+        "exact": "Marginal",
+        "actual": "Convergent",
+        "changedKeys": 1,
+        "severity": 1,
+        "cost": 1,
+        "reproducibility": 1
+      }
+    ],
+    "correctedRetained": []
+  },
+  "turtle": {
+    "legacy": "notSupported",
+    "corrected": "insufficient",
+    "groups": 1,
+    "minimumGroups": 3,
+    "scorePlaceholderNotEvaluated": true
+  },
+  "rhino": {
+    "baseline": 13279,
+    "after": 10777,
+    "retention": 0.8115821974546276,
+    "acceptance": "UNRESOLVED"
+  },
+  "booleanGate": {
+    "cases": 64,
+    "errors": 0
+  },
+  "r2Replay": {
+    "schema": "PEACE-ZOO-001-R2-v1",
+    "scope": "synthetic display classifier regression; not a full Zoo or geopolitical validation",
+    "gridEvaluations": 84500,
+    "gridRows": [
+      {
+        "name": "baseline",
+        "p": 100,
+        "q": 100,
+        "total": 16900,
+        "counts": {
+          "Convergent": 6283,
+          "Marginal": 624,
+          "Divergent": 9993
+        },
+        "mismatches": 0
+      },
+      {
+        "name": "reciprocal",
+        "p": 100,
+        "q": 60,
+        "total": 16900,
+        "counts": {
+          "Convergent": 8441,
+          "Marginal": 402,
+          "Divergent": 8057
+        },
+        "mismatches": 0
+      },
+      {
+        "name": "internal",
+        "p": 80,
+        "q": 100,
+        "total": 16900,
+        "counts": {
+          "Convergent": 10033,
+          "Marginal": 42,
+          "Divergent": 6825
+        },
+        "mismatches": 0
+      },
+      {
+        "name": "combined",
+        "p": 80,
+        "q": 60,
+        "total": 16900,
+        "counts": {
+          "Convergent": 13279,
+          "Marginal": 36,
+          "Divergent": 3585
+        },
+        "mismatches": 0
+      },
+      {
+        "name": "weaker",
+        "p": 80,
+        "q": 90,
+        "total": 16900,
+        "counts": {
+          "Convergent": 10777,
+          "Marginal": 3,
+          "Divergent": 6120
+        },
+        "mismatches": 0
+      }
+    ],
+    "gridMismatches": 0,
+    "historicalCounterexamplesFixed": 23,
+    "additionalBoundaryControls": 17,
+    "naturalStringControl": 1,
+    "invalidInputsRejected": 12,
+    "exactSweepCountsUnchanged": true
+  }
+}
