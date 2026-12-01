@@ -1,0 +1,670 @@
+{
+  "schema": "PEACE-ZOO-SIM-001-v1",
+  "seed": 20261201,
+  "n": 64,
+  "steps": 24,
+  "cutoff": 15,
+  "window": 3,
+  "regimes": [
+    {
+      "id": "baseline",
+      "p": 1,
+      "q": 1,
+      "shock": 0,
+      "missing": 0.08,
+      "bias": 0,
+      "capture": 0,
+      "proxy": 0,
+      "overload": 0
+    },
+    {
+      "id": "reciprocal",
+      "p": 1,
+      "q": 0.6,
+      "shock": 0,
+      "missing": 0.08,
+      "bias": 0,
+      "capture": 0,
+      "proxy": 0,
+      "overload": 0
+    },
+    {
+      "id": "internal",
+      "p": 0.8,
+      "q": 1,
+      "shock": 0,
+      "missing": 0.08,
+      "bias": 0,
+      "capture": 0,
+      "proxy": 0,
+      "overload": 0
+    },
+    {
+      "id": "combined",
+      "p": 0.8,
+      "q": 0.6,
+      "shock": 0,
+      "missing": 0.08,
+      "bias": 0,
+      "capture": 0,
+      "proxy": 0,
+      "overload": 0
+    },
+    {
+      "id": "shock",
+      "p": 0.8,
+      "q": 0.6,
+      "shock": 0.65,
+      "missing": 0.08,
+      "bias": 0,
+      "capture": 0,
+      "proxy": 0,
+      "overload": 0
+    },
+    {
+      "id": "observation_loss",
+      "p": 0.8,
+      "q": 0.6,
+      "shock": 0,
+      "missing": 0.55,
+      "bias": 0,
+      "capture": 0,
+      "proxy": 0,
+      "overload": 0
+    },
+    {
+      "id": "common_mode_bias",
+      "p": 0.8,
+      "q": 0.6,
+      "shock": 0,
+      "missing": 0.08,
+      "bias": 0.38,
+      "capture": 0,
+      "proxy": 0,
+      "overload": 0
+    },
+    {
+      "id": "review_capture",
+      "p": 0.8,
+      "q": 0.6,
+      "shock": 0,
+      "missing": 0.08,
+      "bias": 0,
+      "capture": 1,
+      "proxy": 0,
+      "overload": 0
+    },
+    {
+      "id": "proxy_divergence",
+      "p": 0.8,
+      "q": 0.6,
+      "shock": 0,
+      "missing": 0.08,
+      "bias": 0,
+      "capture": 0,
+      "proxy": 0.65,
+      "overload": 0
+    },
+    {
+      "id": "service_overload",
+      "p": 0.8,
+      "q": 0.6,
+      "shock": 0,
+      "missing": 0.08,
+      "bias": 0,
+      "capture": 0,
+      "proxy": 0,
+      "overload": 0.75
+    }
+  ],
+  "roster": [
+    {
+      "name": "TORTOISE",
+      "module": "Tortoise",
+      "scope": "ordered split; temporal separation contract; Brier gain"
+    },
+    {
+      "name": "OWL",
+      "module": "Owl",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "OCTOPUS",
+      "module": "Octopus",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "GECKO",
+      "module": "Gecko",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "HIVE",
+      "module": "Hive",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "EAGLE",
+      "module": "Eagle",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "CRAB",
+      "module": "Crab",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "SHEPHERD",
+      "module": "Shepherd",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "PULSE",
+      "module": "Pulse",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "CAT",
+      "module": "Cat",
+      "scope": "ablation penalty and sign classifier; exact-integer sign reference"
+    },
+    {
+      "name": "FOX",
+      "module": "Fox",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "SPIDER",
+      "module": "Spider",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "RAVEN",
+      "module": "Raven",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "DOLPHIN",
+      "module": "Dolphin",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "ANT",
+      "module": "Ant",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "MOTH",
+      "module": "Moth",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "SHARK",
+      "module": "Shark",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "PENGUIN",
+      "module": "Penguin",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "BAT",
+      "module": "Bat",
+      "scope": "verdict kernel with source placebo precedence; fitting excluded"
+    },
+    {
+      "name": "HEDGEHOG",
+      "module": "Hedgehog",
+      "scope": "generalization verdict and environment separation obligation; training excluded"
+    },
+    {
+      "name": "CROCODILE",
+      "module": "Crocodile",
+      "scope": "difference-in-differences kernel and conditional identification contract"
+    },
+    {
+      "name": "DRAGON",
+      "module": "Dragon",
+      "scope": "rank aggregation of precomputed component columns; feature extraction and model training not ported"
+    },
+    {
+      "name": "TURTLE",
+      "module": "Turtle",
+      "scope": "summary verdict and veto precedence; group normalization supplied"
+    },
+    {
+      "name": "MAGPIE",
+      "module": "Magpie",
+      "scope": "groundedness and history-dependent alarm; entropy/storage excluded"
+    },
+    {
+      "name": "WOLF",
+      "module": "Wolf",
+      "scope": "local channel contribution, weight, EMA and alarm contract; graph aggregation supplied"
+    },
+    {
+      "name": "ELEPHANT",
+      "module": "Elephant",
+      "scope": "active-event filter and fuel-bounded lineage abstraction; full memory API excluded"
+    },
+    {
+      "name": "CHAMELEON",
+      "module": "Chameleon",
+      "scope": "unexplained/noise-adjusted excess; supplied centroid distances"
+    },
+    {
+      "name": "JELLYFISH",
+      "module": "Jellyfish",
+      "scope": "dynamic edge weight, flow, next health and harm; graph aggregation supplied"
+    },
+    {
+      "name": "BEAVER",
+      "module": "Beaver",
+      "scope": "acceptance contract including bounds and rollback flags; external repair not certified"
+    },
+    {
+      "name": "MANTIS",
+      "module": "Mantis",
+      "scope": "calibrated z-score aggregation and state decision; baseline fitting supplied"
+    },
+    {
+      "name": "BISON",
+      "module": "Bison",
+      "scope": "single-component queue transition; exact natural-number capacity bound"
+    },
+    {
+      "name": "WEASEL",
+      "module": "Weasel",
+      "scope": "bounded finding filter; target search/enumeration remains external"
+    },
+    {
+      "name": "SALMON",
+      "module": "Salmon",
+      "scope": "unresolved-mass kernel and fuel-bounded trace abstraction; weighted tracing excluded"
+    },
+    {
+      "name": "ORCA",
+      "module": "Orca",
+      "scope": "handoff checks and aggregate coordination formula; pairwise metrics supplied"
+    },
+    {
+      "name": "MOLE",
+      "module": "Mole",
+      "scope": "observability gap and coverage-gated hidden-failure flag; indicators supplied"
+    },
+    {
+      "name": "LYNX",
+      "module": "Lynx",
+      "scope": "novelty, yield and emergence contract; reference distances supplied"
+    },
+    {
+      "name": "HORSE",
+      "module": "Horse",
+      "scope": "trust/workload/joint-effectiveness kernels and handoff contract"
+    },
+    {
+      "name": "TERMITE",
+      "module": "Termite",
+      "scope": "agent update and synchronous mapping; graph weighted inputs supplied"
+    },
+    {
+      "name": "PHOENIX",
+      "module": "Phoenix",
+      "scope": "recovery completeness and hold-window predicate; fidelity inputs supplied"
+    },
+    {
+      "name": "COBRA",
+      "module": "Cobra",
+      "scope": "persistent/proxy divergence and risk kernels; deltas supplied"
+    },
+    {
+      "name": "WHALE",
+      "module": "Whale",
+      "scope": "cumulative deviation, history gap and stability formula; slope supplied"
+    },
+    {
+      "name": "FALCON",
+      "module": "Falcon",
+      "scope": "latency/missed/reaction-margin kernel; streaming threshold monitor excluded"
+    },
+    {
+      "name": "RHINO",
+      "module": "Rhino",
+      "scope": "retention, amplification and graceful-failure kernels; invariants supplied"
+    },
+    {
+      "name": "BONOBO",
+      "module": "Bonobo",
+      "scope": "gain, exploitation and cooperation score; dispersion supplied"
+    },
+    {
+      "name": "AXOLOTL",
+      "module": "Axolotl",
+      "scope": "recovery, efficiency and resilience; transformation/invariants supplied"
+    },
+    {
+      "name": "BUTTERFLY",
+      "module": "Butterfly",
+      "scope": "layer update, amplification and bounded trajectory; graph comparison excluded"
+    }
+  ],
+  "rankMods": [
+    {
+      "name": "OWL",
+      "blob": "c8e7168a73b3d344d9fca3759bae6ff5b01c4306",
+      "base": [
+        "out['contradiction'].clip(lower=0)",
+        "out['local_instability'].clip(lower=0)"
+      ],
+      "horizon": [
+        "out[f'contradiction_mean_{h}'].clip(lower=0)",
+        "out[f'instability_mean_{h}'].clip(lower=0)",
+        "out[f'contradiction_slope_{h}'].clip(lower=0)",
+        "out[f'instability_slope_{h}'].clip(lower=0)"
+      ]
+    },
+    {
+      "name": "OCTOPUS",
+      "blob": "5f195f3386c8006ba5c9cc5519e08c7830c276d7",
+      "base": [
+        "graph_features['distributed_contradiction']",
+        "graph_features['distributed_dispersion']",
+        "graph_features['missing_fraction']"
+      ],
+      "horizon": [
+        "graph_features[f'dc_mean_{h}']",
+        "graph_features[f'dd_mean_{h}']",
+        "graph_features[f'missing_mean_{h}']"
+      ]
+    },
+    {
+      "name": "GECKO",
+      "blob": "f31273b6d2b66098da7ffeac88cd5d67d890217b",
+      "base": [
+        "out['coherence_loss']",
+        "out['kinetic_outlier']",
+        "out['gradient_loss']",
+        "out['kinetic_gradient']"
+      ],
+      "horizon": [
+        "out[f'coherence_loss_mean_{h}']",
+        "out[f'kinetic_outlier_mean_{h}']",
+        "out[f'gradient_loss_mean_{h}']",
+        "out[f'kinetic_gradient_mean_{h}']"
+      ]
+    },
+    {
+      "name": "HIVE",
+      "blob": "34e06219bc3dfe09bddaff92438970b1253f1672",
+      "base": [
+        "out['interaction_stress']",
+        "out['interaction_variance']",
+        "out['delivery_pressure']",
+        "out['coordination_load']",
+        "out['throughput_conflict']"
+      ],
+      "horizon": [
+        "out[f'stress_mean_{h}']",
+        "out[f'pressure_mean_{h}']",
+        "out[f'coordination_mean_{h}']",
+        "out[f'conflict_mean_{h}']"
+      ]
+    },
+    {
+      "name": "EAGLE",
+      "blob": "9c4480e5f2654d478e6b0803de1ce542067e7ec1",
+      "base": [
+        "out['gradient_loss']",
+        "out['snapshot_anomaly']",
+        "out['gradient_disagreement']",
+        "out['gradient_acceleration']"
+      ],
+      "horizon": [
+        "out[f'loss_mean_{h}']",
+        "out[f'loss_slope_{h}'].clip(lower=0)",
+        "out[f'anomaly_mean_{h}']",
+        "out[f'disagreement_mean_{h}']"
+      ]
+    },
+    {
+      "name": "CRAB",
+      "blob": "0554861ba91cdc95b34f03f99c97a6f02ac1a315",
+      "base": [
+        "out['contradiction_mean']",
+        "out['contradiction_max']",
+        "out['contradiction_variance']",
+        "out['contradiction_velocity'].clip(lower=0)",
+        "out['contradiction_acceleration'].clip(lower=0)",
+        "out['consensus_instability']"
+      ],
+      "horizon": [
+        "out[f'contradiction_mean_{h}']",
+        "out[f'contradiction_max_{h}']",
+        "out[f'consensus_instability_{h}']",
+        "out[f'contradiction_velocity_{h}'].clip(lower=0)"
+      ]
+    },
+    {
+      "name": "SHEPHERD",
+      "blob": "95a5c0c0872c1d9b51750c4fb542c6031df493e0",
+      "base": [
+        "out['error_pressure']",
+        "out['recovery_deficit']",
+        "out['progress_stall']",
+        "out['trajectory_contradiction']",
+        "out['error_recurrence']",
+        "out['hazard_velocity'].clip(lower=0)",
+        "out['hazard_acceleration'].clip(lower=0)"
+      ],
+      "horizon": [
+        "out[f'error_pressure_mean_{h}']",
+        "out[f'recovery_deficit_mean_{h}']",
+        "out[f'progress_stall_mean_{h}']",
+        "out[f'contradiction_mean_{h}']",
+        "out[f'recurrence_mean_{h}']"
+      ]
+    },
+    {
+      "name": "PULSE",
+      "blob": "1f26f73a3259116ce9bee4bb7322b849f559ab34",
+      "base": [
+        "out['uncertainty_state']",
+        "out['reviewer_instability']",
+        "out['safety_pressure']",
+        "out['distribution_pressure']",
+        "out['longitudinal_contradiction']",
+        "out['safety_velocity'].clip(lower=0)",
+        "out['safety_acceleration'].clip(lower=0)"
+      ],
+      "horizon": [
+        "out[f'uncertainty_mean_{h}']",
+        "out[f'reviewer_mean_{h}']",
+        "out[f'safety_mean_{h}']",
+        "out[f'distribution_mean_{h}']",
+        "out[f'contradiction_mean_{h}']"
+      ]
+    },
+    {
+      "name": "FOX",
+      "blob": "a1c1f9d7497da596b233c7f100bcc7f510a4b0da",
+      "base": [
+        "out['feedback_gain_proxy']",
+        "out['feedback_peak']",
+        "out['feedback_dispersion']",
+        "out['oscillation_amplitude']",
+        "out['damping_loss']",
+        "out['overshoot']"
+      ],
+      "horizon": [
+        "out[f'gain_mean_{h}']",
+        "out[f'osc_mean_{h}']",
+        "out[f'damping_mean_{h}']",
+        "out[f'overshoot_mean_{h}']"
+      ]
+    },
+    {
+      "name": "SPIDER",
+      "blob": "2c64453e098fe630e7e80eb5c1ec4b7cf96c6176",
+      "base": [
+        "out['edge_stress_mean']",
+        "out['edge_stress_max']",
+        "out['edge_stress_dispersion']",
+        "out['edge_stress_concentration']",
+        "out['edge_velocity_positive']",
+        "out['local_global_divergence']"
+      ],
+      "horizon": [
+        "out[f'stress_mean_{h}']",
+        "out[f'stress_max_{h}']",
+        "out[f'velocity_mean_{h}']",
+        "out[f'divergence_mean_{h}']"
+      ]
+    },
+    {
+      "name": "RAVEN",
+      "blob": "ae09e1a0b78f636c91f690bc89b03737025d8e26",
+      "base": [
+        "out['residual_mean_abs']",
+        "out['residual_variance']",
+        "out['residual_coupling']",
+        "out['residual_persistence']"
+      ],
+      "horizon": [
+        "out[f'residual_mean_{h}']",
+        "out[f'residual_var_{h}']",
+        "out[f'residual_velocity_{h}'].abs()"
+      ]
+    },
+    {
+      "name": "DOLPHIN",
+      "blob": "32c43643e9ebe5ba4d353cc72e230640ea2a509c",
+      "base": [
+        "out['relational_residual_mean']",
+        "out['relational_residual_max']",
+        "out['relational_dispersion']",
+        "out['reconstruction_error']",
+        "out['missing_fraction']",
+        "out['latent_velocity'].clip(lower=0)",
+        "out['latent_acceleration'].clip(lower=0)"
+      ],
+      "horizon": [
+        "out[f'residual_mean_{h}']",
+        "out[f'reconstruction_mean_{h}']",
+        "out[f'missing_mean_{h}']",
+        "out[f'velocity_mean_{h}'].clip(lower=0)"
+      ]
+    },
+    {
+      "name": "ANT",
+      "blob": "625f6b87256144f515b024980356d6c50c4debe5",
+      "base": [
+        "out['propagation_pressure_mean']",
+        "out['propagation_pressure_max']",
+        "out['propagation_dispersion']",
+        "out['bottleneck_concentration']",
+        "out['network_local_risk']",
+        "out['network_risk_divergence']",
+        "out['propagation_velocity'].clip(lower=0)"
+      ],
+      "horizon": [
+        "out[f'pressure_mean_{h}']",
+        "out[f'bottleneck_mean_{h}']",
+        "out[f'local_risk_mean_{h}']",
+        "out[f'velocity_mean_{h}'].clip(lower=0)"
+      ]
+    },
+    {
+      "name": "MOTH",
+      "blob": "3a1997f391d5817a7e6453683373ba7c1f348cd2",
+      "base": [
+        "out['cross_scale_agreement'].abs()",
+        "out['recurrence_mean']",
+        "out['recurrence_peak']",
+        "out['scale_concentration']",
+        "out['oscillation_power_mean']",
+        "out['oscillation_growth']",
+        "out['recurrence_change']"
+      ],
+      "horizon": []
+    },
+    {
+      "name": "SHARK",
+      "blob": "2c0231b86216ffd5633c39f5a78fa6d21a687347",
+      "base": [
+        "out['kinematic_contradiction']",
+        "out['control_oscillation']",
+        "out['control_reversal_rate']",
+        "out['boundary_pressure']",
+        "out['obstacle_pressure']",
+        "out['recovery_pressure']",
+        "out['hazard_velocity'].clip(lower=0)",
+        "out['hazard_acceleration'].clip(lower=0)",
+        "out['recursive_hazard']"
+      ],
+      "horizon": [
+        "out[f'contradiction_mean_{h}']",
+        "out[f'oscillation_mean_{h}']",
+        "out[f'boundary_mean_{h}']",
+        "out[f'recovery_mean_{h}']"
+      ]
+    },
+    {
+      "name": "PENGUIN",
+      "blob": "117afe0c11301df439d4603d1edbc13c60f3de18",
+      "base": [
+        "out['noise_variance']",
+        "out['gradient_instability']",
+        "out['cross_channel_disagreement']",
+        "out['entropy_proxy']",
+        "out['scale_drift']",
+        "1.0 / (out['snr_proxy'] + EPS)"
+      ],
+      "horizon": [
+        "out[f'noise_mean_{h}']",
+        "1.0 / (out[f'snr_mean_{h}'] + EPS)",
+        "out[f'entropy_mean_{h}']",
+        "out[f'gradient_mean_{h}']"
+      ]
+    },
+    {
+      "name": "DRAGON",
+      "blob": "b336527024f9aa0c354683715101f85530635cd9",
+      "base": [
+        "out['escape_pressure']",
+        "out['assigned_distance']",
+        "out['velocity']",
+        "out['acceleration']",
+        "out['direction_change']",
+        "1.0 / (out['regime_run_length'] + 1.0)",
+        "1.0 - out['recursive_attractor_strength'].rank(pct=True)"
+      ],
+      "horizon": [
+        "out[f'distance_mean_{h}']",
+        "out[f'escape_mean_{h}']",
+        "out[f'velocity_mean_{h}']",
+        "1.0 - out[f'persistence_mean_{h}']"
+      ]
+    }
+  ],
+  "extensions": [
+    "CHIMERA",
+    "CIRCUS",
+    "ZOO-MONSTER",
+    "WOODPECKER",
+    "NIGHTINGALE",
+    "PEGASUS"
+  ],
+  "undefined": [
+    "HARLEQUINN"
+  ],
+  "sources": {
+    "mainRevision": "44d9881e8878a702fdfa47da53d80436276d92a6",
+    "coverageBlob": "377fb251c44cc2c956fed0015bf59b8971d13139",
+    "coreBlob": "4fe032e03c3ea044d7651eeba99c15ee56c90fd6",
+    "extensionsBlob": "7c8f2948b884b555a759d5e2861996a955d681f9",
+    "pegasusSpecBlob": "e13722a936ef305263f513c4ca0d549b318b5270",
+    "illustrationRosterBlob": "cc6e811696d5cd625f855e197fdd13d0393449fe",
+    "peaceRevision": "d7e2fc03ee000d64e2a819116aee4937364bdd35"
+  }
+}
