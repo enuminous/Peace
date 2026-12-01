@@ -10,6 +10,10 @@ An evidence-bounded research site, synthetic laboratory and proposed architectur
 - [Exact synthetic experiment](research/EXPERIMENT.md) · [Source and agenda registry](data/registry.json)
 - [Contributing and correction process](CONTRIBUTING.md)
 
+## Zoo audit
+
+[PEACE-ZOO-001 — published bounded execution](audits/2026-12-01-zoo/README.md) · [46-row ledger](audits/2026-12-01-zoo/roster.csv) · [Raw results](audits/2026-12-01-zoo/results.json). 1 PASS, 2 FAIL (same underlying boundary defect), 43 UNRESOLVED. Exact synthetic sweep reproduced; interactive label defect preserved. No full Zoo or Lean execution claimed.
+
 ## Run locally
 
 Clone the repository and open `index.html` directly in a modern browser. No remote APIs, package installation, analytics, accounts or network calls are needed for the interactive panels. External links navigate to cited sources. Alternatively:

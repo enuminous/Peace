@@ -1,0 +1,22 @@
+name: Replay Peace Zoo audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'audits/2026-12-01-zoo/**'
+      - '.github/workflows/zoo-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node audits/2026-12-01-zoo/run.cjs > /tmp/peace-zoo.json
+      - run: diff -u audits/2026-12-01-zoo/results.json /tmp/peace-zoo.json

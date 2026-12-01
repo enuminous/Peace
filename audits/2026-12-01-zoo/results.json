@@ -1,0 +1,397 @@
+{
+  "schema": "PEACE-ZOO-001-v1",
+  "scope": "synthetic, fixed grid, source-level replay; no real-world or Lean execution",
+  "rows": [
+    {
+      "name": "baseline",
+      "p": 100,
+      "q": 100,
+      "stable": 6283,
+      "total": 16900,
+      "labelMismatches": 12,
+      "falseConvergent": 12
+    },
+    {
+      "name": "reciprocal",
+      "p": 100,
+      "q": 60,
+      "stable": 8441,
+      "total": 16900,
+      "labelMismatches": 0,
+      "falseConvergent": 0
+    },
+    {
+      "name": "internal",
+      "p": 80,
+      "q": 100,
+      "stable": 10033,
+      "total": 16900,
+      "labelMismatches": 0,
+      "falseConvergent": 0
+    },
+    {
+      "name": "combined",
+      "p": 80,
+      "q": 60,
+      "stable": 13279,
+      "total": 16900,
+      "labelMismatches": 8,
+      "falseConvergent": 0
+    },
+    {
+      "name": "weaker",
+      "p": 80,
+      "q": 90,
+      "stable": 10777,
+      "total": 16900,
+      "labelMismatches": 3,
+      "falseConvergent": 0
+    }
+  ],
+  "totalEvaluations": 84500,
+  "displayMismatches": [
+    {
+      "name": "baseline",
+      "a": 2,
+      "d": 3,
+      "b": 7,
+      "c": 8,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 2,
+      "d": 3,
+      "b": 8,
+      "c": 7,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 3,
+      "d": 2,
+      "b": 7,
+      "c": 8,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 3,
+      "d": 2,
+      "b": 8,
+      "c": 7,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 6,
+      "d": 7,
+      "b": 2,
+      "c": 6,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 6,
+      "d": 7,
+      "b": 3,
+      "c": 4,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 6,
+      "d": 7,
+      "b": 4,
+      "c": 3,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 6,
+      "d": 7,
+      "b": 6,
+      "c": 2,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 7,
+      "d": 6,
+      "b": 2,
+      "c": 6,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 7,
+      "d": 6,
+      "b": 3,
+      "c": 4,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 7,
+      "d": 6,
+      "b": 4,
+      "c": 3,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "baseline",
+      "a": 7,
+      "d": 6,
+      "b": 6,
+      "c": 2,
+      "p": 100,
+      "q": 100,
+      "exact": "Marginal",
+      "displayed": "Convergent",
+      "rho": 0.9999999999999999
+    },
+    {
+      "name": "combined",
+      "a": 5,
+      "d": 11,
+      "b": 4,
+      "c": 5,
+      "p": 80,
+      "q": 60,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "combined",
+      "a": 5,
+      "d": 11,
+      "b": 5,
+      "c": 4,
+      "p": 80,
+      "q": 60,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "combined",
+      "a": 8,
+      "d": 9,
+      "b": 4,
+      "c": 7,
+      "p": 80,
+      "q": 60,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "combined",
+      "a": 8,
+      "d": 9,
+      "b": 7,
+      "c": 4,
+      "p": 80,
+      "q": 60,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "combined",
+      "a": 9,
+      "d": 8,
+      "b": 4,
+      "c": 7,
+      "p": 80,
+      "q": 60,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "combined",
+      "a": 9,
+      "d": 8,
+      "b": 7,
+      "c": 4,
+      "p": 80,
+      "q": 60,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "combined",
+      "a": 11,
+      "d": 5,
+      "b": 4,
+      "c": 5,
+      "p": 80,
+      "q": 60,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "combined",
+      "a": 11,
+      "d": 5,
+      "b": 5,
+      "c": 4,
+      "p": 80,
+      "q": 60,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "weaker",
+      "a": 8,
+      "d": 8,
+      "b": 2,
+      "c": 8,
+      "p": 80,
+      "q": 90,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "weaker",
+      "a": 8,
+      "d": 8,
+      "b": 4,
+      "c": 4,
+      "p": 80,
+      "q": 90,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    },
+    {
+      "name": "weaker",
+      "a": 8,
+      "d": 8,
+      "b": 8,
+      "c": 2,
+      "p": 80,
+      "q": 90,
+      "exact": "Marginal",
+      "displayed": "Divergent",
+      "rho": 1.0000000000000002
+    }
+  ],
+  "cat": {
+    "lossDefinition": "unstable or marginal grid count, not prediction error",
+    "fullLoss": 3621,
+    "removeReciprocalLoss": 6867,
+    "removeInternalLoss": 8459,
+    "removeReciprocalPenalty": 3246,
+    "removeInternalPenalty": 4838
+  },
+  "weasel": {
+    "anchor": [
+      2,
+      3,
+      7,
+      7
+    ],
+    "budget": 1,
+    "retained": [
+      {
+        "name": "baseline",
+        "a": 2,
+        "d": 3,
+        "b": 7,
+        "c": 8,
+        "p": 100,
+        "q": 100,
+        "exact": "Marginal",
+        "displayed": "Convergent",
+        "rho": 0.9999999999999999,
+        "changedKeys": 1,
+        "severity": 1,
+        "cost": 1,
+        "reproducibility": 1
+      },
+      {
+        "name": "baseline",
+        "a": 2,
+        "d": 3,
+        "b": 8,
+        "c": 7,
+        "p": 100,
+        "q": 100,
+        "exact": "Marginal",
+        "displayed": "Convergent",
+        "rho": 0.9999999999999999,
+        "changedKeys": 1,
+        "severity": 1,
+        "cost": 1,
+        "reproducibility": 1
+      }
+    ]
+  },
+  "turtle": {
+    "verdict": "notSupported",
+    "evidenceGroups": 1,
+    "veto": true,
+    "scorePlaceholderNotEvaluated": true
+  },
+  "rhino": {
+    "baseline": 13279,
+    "after": 10777,
+    "retention": 0.8115821974546276,
+    "interpretation": "descriptive only; no validated resilience criterion"
+  },
+  "booleanGate": {
+    "cases": 64,
+    "errors": []
+  }
+}
