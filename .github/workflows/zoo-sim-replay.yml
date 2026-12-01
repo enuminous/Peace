@@ -1,0 +1,20 @@
+name: Replay conditional Peace Zoo simulation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'audits/2026-12-01-zoo-sim/**'
+      - '.github/workflows/zoo-sim-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node audits/2026-12-01-zoo-sim/run.cjs > /tmp/peace-zoo-sim.json
+      - run: diff -u audits/2026-12-01-zoo-sim/results.json /tmp/peace-zoo-sim.json
